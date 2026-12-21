@@ -212,8 +212,9 @@ About the tool:
   without a path, so the assembler has to be told where the MASM32 `include`
   and `lib` folders are. `assemble.bat` does it.
 - The build needs BYACC/J installed separately.
-- The build and both test scripts were run on Windows 11, from cmd and from
-  Git Bash. The Linux build is exercised only by the CI workflow.
+- The build and the tests were run on Windows 11 (from cmd and from Git Bash,
+  with JDK 21 and Java 8) and on Ubuntu 24.04 (with OpenJDK 17 and the
+  `byacc-j` package). Other systems and versions were not tried.
 - The compiler always ends with exit code 0, whether the program had errors
   or not. The errors are only in the listing it prints.
 - Messages are in Spanish and there is no option to change that.
