@@ -1,0 +1,98 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , z:prueba , 4$s )
+1   ( > , 4$s , 1$s )
+2   ( BF , [1] , [5] )
+3   ( + , z:prueba , 1$s )
+4   ( := , z:prueba , [3] )
+5   ( := , p:prueba:f , 4$s )
+6   ( CALL , f:prueba , - )
+7   ( := , z:prueba , [6] )
+8   ( + , 10.0 , 1.0 )
+9   ( := , s:prueba , [8] )
+10  ( + , 8$s , 1$s )
+11  ( := , z:prueba , [10] )
+12  ( > , z:prueba , 0$s )
+13  ( BF , [12] , [14] )
+14  ( := , w:prueba , 1$s )
+15  ( < , w:prueba , 5$s )
+16  ( BF , [15] , [20] )
+17  ( + , w:prueba , 1$s )
+18  ( := , w:prueba , [17] )
+19  ( BI , [15] , - )
+
+FUNCION f:prueba
+0   ( POUT , p:prueba:f , - )
+1   ( RET , p:prueba:f , - )
+2   ( RET , 0$s , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , z:prueba , 4$s )
+1   ( > , 4$s , 1$s )
+2   ( BF , [1] , [5] )
+3   ( + , z:prueba , 1$s )
+4   ( := , z:prueba , [3] )
+5   ( := , p:prueba:f , 4$s )
+6   ( CALL , f:prueba , - )
+7   ( := , z:prueba , [6] )
+8   ( := , s:prueba , 11.0 )
+9   ( := , z:prueba , 9$s )
+10  ( > , z:prueba , 0$s )
+11  ( BF , [10] , [12] )
+12  ( := , w:prueba , 1$s )
+13  ( < , w:prueba , 5$s )
+14  ( BF , [13] , [18] )
+15  ( + , w:prueba , 1$s )
+16  ( := , w:prueba , [15] )
+17  ( BI , [13] , - )
+
+FUNCION f:prueba
+0   ( POUT , p:prueba:f , - )
+1   ( RET , p:prueba:f , - )
+2   ( RET , 0$s , - )
+
+ERRORES
+Linea 26: ERROR SEMANTICO - a la variable comptime x solo se le puede asignar un valor conocido en compilacion.
+Linea 27: ERROR SEMANTICO - la variable comptime y se usa antes de tener un valor.
+Linea 29: ERROR SEMANTICO - no se puede asignar la variable comptime x dentro de un if o un from.
+Linea 32: ERROR SEMANTICO - no se puede asignar la variable comptime y dentro de un if o un from.
+Linea 33: ERROR SEMANTICO - la operacion da 200, que esta fuera del rango de shortint.
+Linea 34: ERROR SEMANTICO - la operacion da 200, que esta fuera del rango de shortint.
+Linea 35: ERROR SEMANTICO - division por cero en una expresion conocida en compilacion.
+
+WARNINGS
+(ninguno)
+
+No se genera codigo Assembler por errores de compilacion.
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+0$s | constante | shortint | 0
+1$s | constante | shortint | 1
+1.0 | constante | singlef | 1.0
+10.0 | constante | singlef | 10.0
+100$s | constante | shortint | 100
+11.0 | constante | singlef | 11.0
+120$s | constante | shortint | 120
+2$s | constante | shortint | 2
+2.5 | constante | singlef | 2.5
+3$s | constante | shortint | 3
+4$s | constante | shortint | 4
+5$s | constante | shortint | 5
+8$s | constante | shortint | 8
+9$s | constante | shortint | 9
+f:prueba | funcion | shortint | -
+    parametros: p:prueba:f (shortint)
+grande:prueba | variable comptime | shortint | -
+p:prueba:f | parametro | shortint | -
+prueba | nombre de programa | - | -
+r:prueba | variable comptime | singlef | 10.0
+s:prueba | variable | singlef | -
+w:prueba | variable | shortint | -
+x:prueba | variable comptime | shortint | 8
+y:prueba | variable comptime | shortint | -
+z:prueba | variable | shortint | -
+Total de simbolos: 24

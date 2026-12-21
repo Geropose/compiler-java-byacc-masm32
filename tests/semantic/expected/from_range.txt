@@ -1,0 +1,62 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( POUT , x:prueba , - )
+1   ( POUT , x:prueba , - )
+2   ( := , x:prueba , 0$s )
+3   ( < , x:prueba , 127$s )
+4   ( BF , [3] , [9] )
+5   ( POUT , x:prueba , - )
+6   ( + , x:prueba , 1$s )
+7   ( := , x:prueba , [6] )
+8   ( BI , [3] , - )
+9   ( := , x:prueba , 0$s )
+10  ( > , x:prueba , -128$s )
+11  ( BF , [10] , [16] )
+12  ( POUT , x:prueba , - )
+13  ( - , x:prueba , 1$s )
+14  ( := , x:prueba , [13] )
+15  ( BI , [10] , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( POUT , x:prueba , - )
+1   ( POUT , x:prueba , - )
+2   ( := , x:prueba , 0$s )
+3   ( < , x:prueba , 127$s )
+4   ( BF , [3] , [9] )
+5   ( POUT , x:prueba , - )
+6   ( + , x:prueba , 1$s )
+7   ( := , x:prueba , [6] )
+8   ( BI , [3] , - )
+9   ( := , x:prueba , 0$s )
+10  ( > , x:prueba , -128$s )
+11  ( BF , [10] , [16] )
+12  ( POUT , x:prueba , - )
+13  ( - , x:prueba , 1$s )
+14  ( := , x:prueba , [13] )
+15  ( BI , [10] , - )
+
+ERRORES
+Linea 7: ERROR SEMANTICO - la variable del from se pasa del rango de shortint en la ultima vuelta.
+Linea 9: ERROR SEMANTICO - la variable del from se pasa del rango de shortint en la ultima vuelta.
+
+WARNINGS
+(ninguno)
+
+No se genera codigo Assembler por errores de compilacion.
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+-100$s | constante | shortint | -100
+-128$s | constante | shortint | -128
+0$s | constante | shortint | 0
+1$s | constante | shortint | 1
+100$s | constante | shortint | 100
+127$s | constante | shortint | 127
+20$s | constante | shortint | 20
+50$s | constante | shortint | 50
+prueba | nombre de programa | - | -
+x:prueba | variable | shortint | -
+Total de simbolos: 10

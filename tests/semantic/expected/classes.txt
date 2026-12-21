@@ -1,0 +1,122 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , o1:prueba , o2:prueba )
+1   ( := , pa:prueba:ca:m , 5$s )
+2   ( CALL , m:prueba:ca , o1:prueba )
+3   ( := , n:prueba , [2] )
+
+METODO m:prueba:ca
+0   ( := , a:prueba:ca , pa:prueba:ca:m )
+1   ( RET , 0$s , - )
+
+METODO escala:prueba:cb
+0   ( RET , f:prueba:cb:escala , - )
+1   ( RET , 0.0 , - )
+
+METODO m:prueba:cd
+0   ( RET , p:prueba:cd:m , - )
+1   ( RET , 0$s , - )
+
+METODO sin_nombre#1:prueba:cd
+0   ( RET , q:prueba:cd:sin_nombre#1 , - )
+1   ( RET , 0$s , - )
+
+FUNCION f:prueba
+0   ( RET , 0$s , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , o1:prueba , o2:prueba )
+1   ( := , pa:prueba:ca:m , 5$s )
+2   ( CALL , m:prueba:ca , o1:prueba )
+3   ( := , n:prueba , [2] )
+
+METODO m:prueba:ca
+0   ( := , a:prueba:ca , pa:prueba:ca:m )
+1   ( RET , 0$s , - )
+
+METODO escala:prueba:cb
+0   ( RET , f:prueba:cb:escala , - )
+1   ( RET , 0.0 , - )
+
+METODO m:prueba:cd
+0   ( RET , p:prueba:cd:m , - )
+1   ( RET , 0$s , - )
+
+METODO sin_nombre#1:prueba:cd
+0   ( RET , q:prueba:cd:sin_nombre#1 , - )
+1   ( RET , 0$s , - )
+
+FUNCION f:prueba
+0   ( RET , 0$s , - )
+
+ERRORES
+Linea 11: ERROR SEMANTICO - la variable z no fue declarada.
+Linea 24: ERROR SEMANTICO - las clases ca y cc tienen el mismo codigo y distinta estructura.
+Linea 37: ERROR SEMANTICO - m ya fue declarada en este ambito como metodo.
+Linea 48: ERROR SEMANTICO - no se puede retornar un objeto.
+Linea 52: ERROR SEMANTICO - no se puede asignar un objeto de clase cd a un objeto de clase ca: distinto codigo.
+Linea 54: ERROR SEMANTICO - el metodo noexiste no esta declarado en la clase ca.
+Linea 55: ERROR SEMANTICO - m recibe 1 parametro y se le pasan 2.
+Linea 56: ERROR SEMANTICO - el parametro 1 de m es shortint y se le pasa un singlef.
+Linea 57: ERROR SEMANTICO - no se puede operar con objetos.
+Linea 58: ERROR SEMANTICO - no se puede asignar un valor numerico a un objeto.
+Linea 59: ERROR SEMANTICO - no se puede asignar un objeto a una variable numerica.
+Linea 60: ERROR SEMANTICO - no se puede imprimir un objeto en pout.
+Linea 61: ERROR SEMANTICO - el parametro 1 de f es shortint y se le pasa un ca.
+
+WARNINGS
+(ninguno)
+
+No se genera codigo Assembler por errores de compilacion.
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+0$s | constante | shortint | 0
+0.0 | constante | singlef | 0.0
+1$s | constante | shortint | 1
+2.5 | constante | singlef | 2.5
+3$s | constante | shortint | 3
+5$s | constante | shortint | 5
+6$s | constante | shortint | 6
+a:prueba:ca | atributo | shortint | -
+ca:prueba | clase | - | -
+    codigo: c10
+    atributos: a:prueba:ca (shortint), z:prueba:ca (shortint)
+cb:prueba | clase | - | -
+    codigo: c10
+    atributos: x:prueba:cb (shortint), y:prueba:cb (shortint)
+cc:prueba | clase | - | -
+    codigo: c10
+    atributos: x:prueba:cc (shortint), y:prueba:cc (singlef)
+cd:prueba | clase | - | -
+    codigo: c20
+    atributos: x:prueba:cd (shortint), y:prueba:cd (shortint)
+escala:prueba:cb | metodo | singlef | -
+    parametros: f:prueba:cb:escala (singlef)
+f:prueba | funcion | shortint | -
+    parametros: x:prueba:f (shortint)
+f:prueba:cb:escala | parametro | singlef | -
+m:prueba:ca | metodo | shortint | -
+    parametros: pa:prueba:ca:m (shortint)
+m:prueba:cd | metodo | shortint | -
+    parametros: p:prueba:cd:m (shortint)
+n:prueba | variable | shortint | -
+o1:prueba | objeto | ca:prueba | -
+o2:prueba | objeto | cb:prueba | -
+o3:prueba | objeto | cd:prueba | -
+p:prueba:cd:m | parametro | shortint | -
+pa:prueba:ca:m | parametro | shortint | -
+prueba | nombre de programa | - | -
+q:prueba:cd:sin_nombre#1 | parametro | shortint | -
+x:prueba:cb | atributo | shortint | -
+x:prueba:cc | atributo | shortint | -
+x:prueba:cd | atributo | shortint | -
+x:prueba:f | parametro | shortint | -
+y:prueba:cb | atributo | shortint | -
+y:prueba:cc | atributo | singlef | -
+y:prueba:cd | atributo | shortint | -
+z:prueba:ca | atributo | shortint | -
+Total de simbolos: 33

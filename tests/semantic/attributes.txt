@@ -1,0 +1,30 @@
+// Redeclaracion de atributos. En figura, alto aparece dos veces (una en la misma lista y otra en una
+// segunda declaracion) y area se declara como atributo y como metodo: son tres errores. Que caja tenga
+// tambien un atributo alto, que haya una variable global ancho y que un parametro se llame igual que
+// un atributo esta bien. Al final, el metodo usa un atributo que la clase no tiene.
+prueba
+shortint ancho;
+class figura c10
+begin
+    shortint alto, ancho, alto;
+    singlef alto;
+    shortint area;
+    shortint area(shortint f)
+    begin
+        ret(alto * ancho * f);
+    end;
+end;
+class caja c20
+begin
+    shortint alto, fondo;
+    shortint volumen(shortint fondo)
+    begin
+        ret(alto * fondo * profundidad);
+    end;
+end;
+figura f1;
+caja c1;
+begin
+    ancho := 2$s;
+    f1[0$s] := ancho;
+end

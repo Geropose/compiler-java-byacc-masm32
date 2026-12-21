@@ -1,0 +1,75 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 1$s )
+1   ( < , a:prueba , b:prueba )
+2   ( BF , [1] , [9] )
+3   ( > , b:prueba , 10$s )
+4   ( BF , [3] , [6] )
+5   ( := , b:prueba , 10$s )
+6   ( + , a:prueba , b:prueba )
+7   ( POUT , [6] , - )
+8   ( BI , [10] , - )
+9   ( POUT , "menor o igual" , - )
+10  ( POUT , b:prueba , - )
+
+FUNCION maximo:prueba
+0   ( > , x:prueba:maximo , a:prueba )
+1   ( BF , [0] , [4] )
+2   ( := , a:prueba , x:prueba:maximo )
+3   ( BI , [7] , - )
+4   ( == , x:prueba:maximo , a:prueba )
+5   ( BF , [4] , [7] )
+6   ( POUT , "iguales" , - )
+7   ( RET , a:prueba , - )
+8   ( RET , 0$s , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 1$s )
+1   ( < , a:prueba , b:prueba )
+2   ( BF , [1] , [9] )
+3   ( > , b:prueba , 10$s )
+4   ( BF , [3] , [6] )
+5   ( := , b:prueba , 10$s )
+6   ( + , a:prueba , b:prueba )
+7   ( POUT , [6] , - )
+8   ( BI , [10] , - )
+9   ( POUT , "menor o igual" , - )
+10  ( POUT , b:prueba , - )
+
+FUNCION maximo:prueba
+0   ( > , x:prueba:maximo , a:prueba )
+1   ( BF , [0] , [4] )
+2   ( := , a:prueba , x:prueba:maximo )
+3   ( BI , [7] , - )
+4   ( == , x:prueba:maximo , a:prueba )
+5   ( BF , [4] , [7] )
+6   ( POUT , "iguales" , - )
+7   ( RET , a:prueba , - )
+8   ( RET , 0$s , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/semantic/if_pout.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"iguales" | cadena | cadena | -
+"menor o igual" | cadena | cadena | -
+0$s | constante | shortint | 0
+1$s | constante | shortint | 1
+10$s | constante | shortint | 10
+@aux1 | auxiliar | shortint | -
+a:prueba | variable | shortint | -
+b:prueba | variable | shortint | -
+maximo:prueba | funcion | shortint | -
+    parametros: x:prueba:maximo (shortint)
+prueba | nombre de programa | - | -
+x:prueba:maximo | parametro | shortint | -
+Total de simbolos: 11

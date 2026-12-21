@@ -1,0 +1,20 @@
+// Errores del from: variable singlef, constante singlef, variable no declarada,
+// variable comptime, paso 0 y paso negativo. Ninguno genera los tercetos del bucle.
+prueba
+shortint i;
+singlef r;
+comptime shortint c;
+begin
+    from r := 1$s to 5$s by 1$s repeat
+        pout(r);
+    from i := 1$s to 5.0 by 1$s repeat
+        pout(i);
+    from n := 1$s to 5$s by 1$s repeat
+        pout(i);
+    from c := 1$s to 5$s by 1$s repeat
+        pout(i);
+    from i := 1$s to 5$s by 0$s repeat
+        pout(i);
+    from i := 5$s to 1$s by -1$s repeat
+        pout(i);
+end

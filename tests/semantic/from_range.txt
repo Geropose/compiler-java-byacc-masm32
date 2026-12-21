@@ -1,0 +1,15 @@
+// From que se pasa del rango de shortint: el de 100 a 127 de 20 en 20 llegaria a 140 y el de -100 a -128
+// de 50 en 50 llegaria a -150, asi que los dos dan error. Los de 0 a 127 y de 0 a -128 terminan justo en
+// el borde y se aceptan.
+prueba
+shortint x;
+begin
+    from x := 100$s to 127$s by 20$s repeat
+        pout(x);
+    from x := -100$s to -128$s by 50$s repeat
+        pout(x);
+    from x := 0$s to 127$s by 1$s repeat
+        pout(x);
+    from x := 0$s to -128$s by 1$s repeat
+        pout(x);
+end

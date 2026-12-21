@@ -1,0 +1,29 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 5$s )
+1   ( POUT , "a" , - )
+2   ( POUT , a:prueba , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 5$s )
+1   ( POUT , "a" , - )
+2   ( POUT , a:prueba , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/semantic/pout_string.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"a" | cadena | cadena | -
+5$s | constante | shortint | 5
+a:prueba | variable | shortint | -
+prueba | nombre de programa | - | -
+Total de simbolos: 4

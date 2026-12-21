@@ -1,0 +1,120 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( * , 2$s , 3$s )
+1   ( * , [0] , b:prueba )
+2   ( := , a:prueba , [1] )
+3   ( * , 2$s , 3$s )
+4   ( * , [3] , 4$s )
+5   ( := , a:prueba , [4] )
+6   ( * , 1.5 , 2.0 )
+7   ( := , r:prueba , [6] )
+8   ( + , b:prueba , 1$s )
+9   ( := , a:prueba , [8] )
+10  ( / , 4$s , 2$s )
+11  ( - , 10$s , [10] )
+12  ( := , a:prueba , [11] )
+13  ( > , a:prueba , 1$s )
+14  ( BF , [13] , [18] )
+15  ( + , 5$s , 5$s )
+16  ( := , a:prueba , [15] )
+17  ( BI , [20] , - )
+18  ( + , 1$s , 1$s )
+19  ( := , a:prueba , [18] )
+20  ( + , 2$s , 3$s )
+21  ( := , b:prueba , [20] )
+22  ( := , i:prueba , 1$s )
+23  ( < , i:prueba , 4$s )
+24  ( BF , [23] , [31] )
+25  ( * , 2$s , 2$s )
+26  ( + , a:prueba , [25] )
+27  ( := , a:prueba , [26] )
+28  ( + , i:prueba , 1$s )
+29  ( := , i:prueba , [28] )
+30  ( BI , [23] , - )
+31  ( * , 7$s , 1$s )
+32  ( := , b:prueba , [31] )
+33  ( + , 1$s , 1$s )
+34  ( := , p:prueba:f , [33] )
+35  ( CALL , f:prueba , - )
+36  ( := , a:prueba , [35] )
+
+FUNCION f:prueba
+0   ( * , 2$s , 3$s )
+1   ( + , p:prueba:f , [0] )
+2   ( RET , [1] , - )
+3   ( RET , 0$s , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( * , 6$s , b:prueba )
+1   ( := , a:prueba , [0] )
+2   ( := , a:prueba , 24$s )
+3   ( := , r:prueba , 3.0 )
+4   ( + , b:prueba , 1$s )
+5   ( := , a:prueba , [4] )
+6   ( := , a:prueba , 8$s )
+7   ( > , a:prueba , 1$s )
+8   ( BF , [7] , [11] )
+9   ( := , a:prueba , 10$s )
+10  ( BI , [12] , - )
+11  ( := , a:prueba , 2$s )
+12  ( := , b:prueba , 5$s )
+13  ( := , i:prueba , 1$s )
+14  ( < , i:prueba , 4$s )
+15  ( BF , [14] , [21] )
+16  ( + , a:prueba , 4$s )
+17  ( := , a:prueba , [16] )
+18  ( + , i:prueba , 1$s )
+19  ( := , i:prueba , [18] )
+20  ( BI , [14] , - )
+21  ( := , b:prueba , 7$s )
+22  ( := , p:prueba:f , 2$s )
+23  ( CALL , f:prueba , - )
+24  ( := , a:prueba , [23] )
+
+FUNCION f:prueba
+0   ( + , p:prueba:f , 6$s )
+1   ( RET , [0] , - )
+2   ( RET , 0$s , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/semantic/constant_folding.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+0$s | constante | shortint | 0
+1$s | constante | shortint | 1
+1.5 | constante | singlef | 1.5
+10$s | constante | shortint | 10
+2$s | constante | shortint | 2
+2.0 | constante | singlef | 2.0
+24$s | constante | shortint | 24
+3$s | constante | shortint | 3
+3.0 | constante | singlef | 3.0
+4$s | constante | shortint | 4
+5$s | constante | shortint | 5
+6$s | constante | shortint | 6
+7$s | constante | shortint | 7
+8$s | constante | shortint | 8
+@aux1 | auxiliar | shortint | -
+@aux2 | auxiliar | shortint | -
+@aux3 | auxiliar | shortint | -
+@aux4 | auxiliar | shortint | -
+@aux5 | auxiliar | shortint | -
+@aux6 | auxiliar | shortint | -
+a:prueba | variable | shortint | -
+b:prueba | variable | shortint | -
+f:prueba | funcion | shortint | -
+    parametros: p:prueba:f (shortint)
+i:prueba | variable | shortint | -
+p:prueba:f | parametro | shortint | -
+prueba | nombre de programa | - | -
+r:prueba | variable | singlef | -
+Total de simbolos: 27

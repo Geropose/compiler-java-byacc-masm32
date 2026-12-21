@@ -1,0 +1,114 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , idx:prueba , 1$s )
+1   ( [] , r1:prueba , 0$s )
+2   ( := , [1] , 10$s )
+3   ( [] , r1:prueba , 1$s )
+4   ( := , [3] , 20$s )
+5   ( [] , r2:prueba , 0$s )
+6   ( := , [5] , 30$s )
+7   ( [] , r1:prueba , idx:prueba )
+8   ( [] , r2:prueba , 0$s )
+9   ( + , [8] , 5$s )
+10  ( := , [7] , [9] )
+11  ( [] , r1:prueba , 0$s )
+12  ( [] , r1:prueba , 1$s )
+13  ( + , [11] , [12] )
+14  ( [] , r2:prueba , 0$s )
+15  ( + , [13] , [14] )
+16  ( := , total:prueba , [15] )
+17  ( [] , r1:prueba , 0$s )
+18  ( [] , r2:prueba , 0$s )
+19  ( < , [17] , [18] )
+20  ( BF , [19] , [22] )
+21  ( POUT , "atributo r1 menor" , - )
+22  ( [] , m1:prueba , 1$s )
+23  ( := , [22] , 2.5 )
+24  ( [] , m1:prueba , 1$s )
+25  ( [] , m1:prueba , 0$s )
+26  ( TOSF , [25] , - )
+27  ( + , [24] , [26] )
+28  ( := , f:prueba , [27] )
+29  ( [] , m1:prueba , 1$s )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , idx:prueba , 1$s )
+1   ( [] , r1:prueba , 0$s )
+2   ( := , [1] , 10$s )
+3   ( [] , r1:prueba , 1$s )
+4   ( := , [3] , 20$s )
+5   ( [] , r2:prueba , 0$s )
+6   ( := , [5] , 30$s )
+7   ( [] , r1:prueba , idx:prueba )
+8   ( [] , r2:prueba , 0$s )
+9   ( + , [8] , 5$s )
+10  ( := , [7] , [9] )
+11  ( [] , r1:prueba , 0$s )
+12  ( [] , r1:prueba , 1$s )
+13  ( + , [11] , [12] )
+14  ( [] , r2:prueba , 0$s )
+15  ( + , [13] , [14] )
+16  ( := , total:prueba , [15] )
+17  ( [] , r1:prueba , 0$s )
+18  ( [] , r2:prueba , 0$s )
+19  ( < , [17] , [18] )
+20  ( BF , [19] , [22] )
+21  ( POUT , "atributo r1 menor" , - )
+22  ( [] , m1:prueba , 1$s )
+23  ( := , [22] , 2.5 )
+24  ( [] , m1:prueba , 1$s )
+25  ( [] , m1:prueba , 0$s )
+26  ( TOSF , [25] , - )
+27  ( + , [24] , [26] )
+28  ( := , f:prueba , [27] )
+29  ( [] , m1:prueba , 1$s )
+
+ERRORES
+Linea 29: ERROR SEMANTICO - no se puede asignar un singlef a un shortint.
+Linea 30: ERROR SEMANTICO - la clase registro no tiene atributo en la posicion 3.
+Linea 31: ERROR SEMANTICO - la clase registro no tiene atributo en la posicion -1.
+Linea 32: ERROR SEMANTICO - el indice de r1[1.0] tiene que ser shortint.
+Linea 33: ERROR SEMANTICO - el indice de r1[f] tiene que ser shortint.
+Linea 34: ERROR SEMANTICO - no se puede saber el tipo de m1[idx]: la clase mixta tiene atributos de distinto tipo.
+Linea 35: ERROR SEMANTICO - idx es una variable y no se puede usar como objeto.
+
+WARNINGS
+(ninguno)
+
+No se genera codigo Assembler por errores de compilacion.
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"atributo r1 menor" | cadena | cadena | -
+-1$s | constante | shortint | -1
+0$s | constante | shortint | 0
+1$s | constante | shortint | 1
+1.0 | constante | singlef | 1.0
+10$s | constante | shortint | 10
+2.5 | constante | singlef | 2.5
+20$s | constante | shortint | 20
+3$s | constante | shortint | 3
+30$s | constante | shortint | 30
+5$s | constante | shortint | 5
+dato1:prueba:registro | atributo | shortint | -
+dato2:prueba:registro | atributo | shortint | -
+dato3:prueba:registro | atributo | shortint | -
+entero:prueba:mixta | atributo | shortint | -
+f:prueba | variable | singlef | -
+idx:prueba | variable | shortint | -
+m1:prueba | objeto | mixta:prueba | -
+mixta:prueba | clase | - | -
+    codigo: c16
+    atributos: entero:prueba:mixta (shortint), real:prueba:mixta (singlef)
+prueba | nombre de programa | - | -
+r1:prueba | objeto | registro:prueba | -
+r2:prueba | objeto | registro:prueba | -
+real:prueba:mixta | atributo | singlef | -
+registro:prueba | clase | - | -
+    codigo: c15
+    atributos: dato1:prueba:registro (shortint), dato2:prueba:registro (shortint), dato3:prueba:registro (shortint)
+total:prueba | variable | shortint | -
+Total de simbolos: 25

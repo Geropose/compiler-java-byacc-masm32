@@ -1,0 +1,44 @@
+// Funciones: invocaciones con uno y varios parametros, cantidad y tipos incorrectos, una funcion
+// anidada, una sin ret, dos auto function (una se invoca a si misma) y un ret en el programa.
+prueba
+shortint a, b;
+singlef r;
+shortint function doble(shortint x)
+begin
+    ret(x * 2$s);
+end
+singlef function promedio(shortint x, singlef y)
+    shortint function mitad(shortint z)
+    begin
+        ret(z / 2$s);
+    end
+begin
+    ret(tosf(mitad(x)) + y);
+end
+singlef function sinret(singlef w)
+begin
+    pout(w);
+end
+auto function mixta(shortint n)
+begin
+    if (n > 0$s)
+        ret(n);
+    else
+        ret(1.5);
+    end_if;
+end;
+auto function siempre(shortint n)
+begin
+    ret(siempre(n));
+end;
+begin
+    a := doble(b);
+    r := promedio(a, r);
+    a := doble(a, b);
+    r := promedio(a, a);
+    r := promedio(a, tosf(a));
+    r := sinret(r);
+    a := mixta(a);
+    r := mixta(a);
+    ret(a);
+end

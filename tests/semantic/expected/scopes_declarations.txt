@@ -1,0 +1,99 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 1$s )
+
+FUNCION f:prueba
+0   ( RET , x:prueba:f , - )
+1   ( RET , 0$s , - )
+
+FUNCION g:prueba:f
+0   ( RET , v:prueba:f:g , - )
+1   ( RET , 0$s , - )
+
+FUNCION sin_nombre#1:prueba
+0   ( RET , z:prueba:sin_nombre#1 , - )
+1   ( RET , 0.0 , - )
+
+FUNCION AUTO h:prueba
+0   ( RET , w:prueba:h , - )
+1   ( RET , 0$s , - )
+
+METODO mover:prueba:punto
+0   ( RET , dx:prueba:punto:mover , - )
+1   ( RET , 0$s , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 1$s )
+
+FUNCION f:prueba
+0   ( RET , x:prueba:f , - )
+1   ( RET , 0$s , - )
+
+FUNCION g:prueba:f
+0   ( RET , v:prueba:f:g , - )
+1   ( RET , 0$s , - )
+
+FUNCION sin_nombre#1:prueba
+0   ( RET , z:prueba:sin_nombre#1 , - )
+1   ( RET , 0.0 , - )
+
+FUNCION AUTO h:prueba
+0   ( RET , w:prueba:h , - )
+1   ( RET , 0$s , - )
+
+METODO mover:prueba:punto
+0   ( RET , dx:prueba:punto:mover , - )
+1   ( RET , 0$s , - )
+
+ERRORES
+Linea 5: ERROR SEMANTICO - a ya fue declarada en este ambito como variable.
+Linea 10: ERROR SEMANTICO - y ya fue declarada en este ambito como parametro.
+Linea 17: ERROR SEMANTICO - f ya fue declarada en este ambito como funcion.
+Linea 35: ERROR SEMANTICO - p1 ya fue declarada en este ambito como objeto.
+Linea 36: ERROR SEMANTICO - la clase figura no fue declarada.
+Linea 37: ERROR SEMANTICO - h ya fue declarada en este ambito como funcion auto.
+Linea 39: ERROR SEMANTICO - punto ya fue declarada en este ambito como clase.
+
+WARNINGS
+(ninguno)
+
+No se genera codigo Assembler por errores de compilacion.
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+0$s | constante | shortint | 0
+0.0 | constante | singlef | 0.0
+1$s | constante | shortint | 1
+a:prueba | variable | shortint | -
+a:prueba:f | variable | singlef | -
+b:prueba | variable | shortint | -
+dx:prueba:punto:mover | parametro | shortint | -
+escala:prueba:punto | atributo | singlef | -
+f:prueba | funcion | shortint | -
+    parametros: x:prueba:f (shortint)
+g:prueba:f | funcion | shortint | -
+    parametros: y:prueba:f:g (singlef)
+h:prueba | funcion auto | shortint | -
+    parametros: w:prueba:h (shortint)
+k:prueba | variable comptime | shortint | -
+mover:prueba:punto | metodo | shortint | -
+    parametros: dx:prueba:punto:mover (shortint)
+p1:prueba | objeto | punto:prueba | -
+p2:prueba | objeto | punto:prueba | -
+prueba | nombre de programa | - | -
+punto:prueba | clase | - | -
+    codigo: c10
+    atributos: x:prueba:punto (shortint), y:prueba:punto (shortint), escala:prueba:punto (singlef)
+q:prueba | objeto | - | -
+v:prueba:f:g | variable | shortint | -
+w:prueba:h | parametro | shortint | -
+x:prueba:f | parametro | shortint | -
+x:prueba:punto | atributo | shortint | -
+y:prueba:f:g | parametro | singlef | -
+y:prueba:punto | atributo | shortint | -
+z:prueba:sin_nombre#1 | parametro | singlef | -
+z:prueba:sin_nombre#2 | atributo | shortint | -
+Total de simbolos: 26

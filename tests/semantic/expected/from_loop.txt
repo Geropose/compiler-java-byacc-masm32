@@ -1,0 +1,122 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , suma:prueba , 0$s )
+1   ( := , i:prueba , 1$s )
+2   ( < , i:prueba , 10$s )
+3   ( BF , [2] , [9] )
+4   ( + , suma:prueba , i:prueba )
+5   ( := , suma:prueba , [4] )
+6   ( + , i:prueba , 1$s )
+7   ( := , i:prueba , [6] )
+8   ( BI , [2] , - )
+9   ( := , j:prueba , 10$s )
+10  ( > , j:prueba , 0$s )
+11  ( BF , [10] , [18] )
+12  ( - , suma:prueba , j:prueba )
+13  ( := , suma:prueba , [12] )
+14  ( POUT , j:prueba , - )
+15  ( - , j:prueba , 2$s )
+16  ( := , j:prueba , [15] )
+17  ( BI , [10] , - )
+18  ( := , k:prueba , -5$s )
+19  ( < , k:prueba , 5$s )
+20  ( BF , [19] , [25] )
+21  ( POUT , k:prueba , - )
+22  ( + , k:prueba , 3$s )
+23  ( := , k:prueba , [22] )
+24  ( BI , [19] , - )
+25  ( := , i:prueba , 0$s )
+26  ( < , i:prueba , 3$s )
+27  ( BF , [26] , [40] )
+28  ( := , j:prueba , 3$s )
+29  ( > , j:prueba , 0$s )
+30  ( BF , [29] , [37] )
+31  ( * , i:prueba , j:prueba )
+32  ( + , suma:prueba , [31] )
+33  ( := , suma:prueba , [32] )
+34  ( - , j:prueba , 1$s )
+35  ( := , j:prueba , [34] )
+36  ( BI , [29] , - )
+37  ( + , i:prueba , 1$s )
+38  ( := , i:prueba , [37] )
+39  ( BI , [26] , - )
+40  ( POUT , suma:prueba , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , suma:prueba , 0$s )
+1   ( := , i:prueba , 1$s )
+2   ( < , i:prueba , 10$s )
+3   ( BF , [2] , [9] )
+4   ( + , suma:prueba , i:prueba )
+5   ( := , suma:prueba , [4] )
+6   ( + , i:prueba , 1$s )
+7   ( := , i:prueba , [6] )
+8   ( BI , [2] , - )
+9   ( := , j:prueba , 10$s )
+10  ( > , j:prueba , 0$s )
+11  ( BF , [10] , [18] )
+12  ( - , suma:prueba , j:prueba )
+13  ( := , suma:prueba , [12] )
+14  ( POUT , j:prueba , - )
+15  ( - , j:prueba , 2$s )
+16  ( := , j:prueba , [15] )
+17  ( BI , [10] , - )
+18  ( := , k:prueba , -5$s )
+19  ( < , k:prueba , 5$s )
+20  ( BF , [19] , [25] )
+21  ( POUT , k:prueba , - )
+22  ( + , k:prueba , 3$s )
+23  ( := , k:prueba , [22] )
+24  ( BI , [19] , - )
+25  ( := , i:prueba , 0$s )
+26  ( < , i:prueba , 3$s )
+27  ( BF , [26] , [40] )
+28  ( := , j:prueba , 3$s )
+29  ( > , j:prueba , 0$s )
+30  ( BF , [29] , [37] )
+31  ( * , i:prueba , j:prueba )
+32  ( + , suma:prueba , [31] )
+33  ( := , suma:prueba , [32] )
+34  ( - , j:prueba , 1$s )
+35  ( := , j:prueba , [34] )
+36  ( BI , [29] , - )
+37  ( + , i:prueba , 1$s )
+38  ( := , i:prueba , [37] )
+39  ( BI , [26] , - )
+40  ( POUT , suma:prueba , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/semantic/from_loop.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+-5$s | constante | shortint | -5
+0$s | constante | shortint | 0
+1$s | constante | shortint | 1
+10$s | constante | shortint | 10
+2$s | constante | shortint | 2
+3$s | constante | shortint | 3
+5$s | constante | shortint | 5
+@aux1 | auxiliar | shortint | -
+@aux2 | auxiliar | shortint | -
+@aux3 | auxiliar | shortint | -
+@aux4 | auxiliar | shortint | -
+@aux5 | auxiliar | shortint | -
+@aux6 | auxiliar | shortint | -
+@aux7 | auxiliar | shortint | -
+@aux8 | auxiliar | shortint | -
+@aux9 | auxiliar | shortint | -
+i:prueba | variable | shortint | -
+j:prueba | variable | shortint | -
+k:prueba | variable | shortint | -
+prueba | nombre de programa | - | -
+suma:prueba | variable | shortint | -
+Total de simbolos: 21

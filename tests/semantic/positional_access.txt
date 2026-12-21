@@ -1,0 +1,36 @@
+// Tema 29: el ejemplo del TP2 con registro, y una clase con atributos de distinto tipo. Los errores son
+// el indice fuera de rango, negativo o singlef, el indice variable sobre mixta y corchetes sobre una variable.
+prueba
+class registro c15
+begin
+    shortint dato1, dato2, dato3;
+end;
+class mixta c16
+begin
+    shortint entero;
+    singlef real;
+end;
+registro r1, r2;
+mixta m1;
+shortint idx, total;
+singlef f;
+begin
+    idx := 1$s;
+    r1[0$s] := 10$s;
+    r1[1$s] := 20$s;
+    r2[0$s] := 30$s;
+    r1[idx] := r2[0$s] + 5$s;
+    total := r1[0$s] + r1[1$s] + r2[0$s];
+    if (r1[0$s] < r2[0$s])
+        pout("atributo r1 menor");
+    end_if;
+    m1[1$s] := 2.5;
+    f := m1[1$s] + tosf(m1[0$s]);
+    total := m1[1$s];
+    r1[3$s] := 1$s;
+    r1[-1$s] := 1$s;
+    r1[1.0] := 1$s;
+    r1[f] := 1$s;
+    total := m1[idx];
+    total := idx[0$s];
+end

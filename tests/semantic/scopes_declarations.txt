@@ -1,0 +1,45 @@
+// Ambitos y declaraciones: funciones anidadas, una clase con atributos y un metodo, objetos,
+// nombres repetidos en el mismo ambito (dan error) y en ambitos distintos (estan bien).
+prueba
+shortint a, b;
+singlef a;
+shortint function f(shortint x)
+    singlef a;
+    shortint function g(singlef y)
+        shortint v;
+        shortint y;
+    begin
+        ret(v);
+    end
+begin
+    ret(x);
+end
+singlef function f(singlef z)
+begin
+    ret(z);
+end
+auto function h(shortint w)
+begin
+    ret(w);
+end;
+class punto c10
+begin
+    shortint x, y;
+    singlef escala;
+    shortint mover(shortint dx)
+    begin
+        ret(dx);
+    end;
+end;
+punto p1, p2;
+punto p1;
+figura q;
+shortint h;
+comptime shortint k;
+class punto c11
+begin
+    shortint z;
+end;
+begin
+    a := 1$s;
+end

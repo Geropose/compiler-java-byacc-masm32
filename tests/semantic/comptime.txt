@@ -1,0 +1,36 @@
+// Tema 22: los ejemplos validos del enunciado que entran en nuestra sintaxis (x := x + 1$s, x en la condicion
+// de un if y x pasada a f), mas tosf y un = del tema 17 sobre comptime. Donde estaba x tiene que ir su valor.
+// Errores: asignarle una variable comun, usarla sin valor, asignarla en un if y en un from, salirse de rango
+// (tambien en un paso intermedio, aunque el resultado final entre) y dividir por cero.
+prueba
+comptime shortint x, y, grande;
+comptime singlef r;
+shortint z, w;
+singlef s;
+shortint function f(shortint p)
+begin
+    pout(p);
+    ret(p);
+end;
+begin
+    x := 3$s;
+    x := x + 1$s;
+    z := x;
+    if (x > 1$s)
+        z := z + 1$s;
+    end_if;
+    z := f(x);
+    r := tosf(x) * 2.5;
+    s := r + 1.0;
+    z := x = (x * 2$s) + 1$s;
+    x := z;
+    w := y;
+    if (z > 0$s)
+        x := 5$s;
+    end_if;
+    from w := 1$s to 5$s by 1$s repeat
+        y := 2$s;
+    grande := 100$s + 100$s;
+    grande := 100$s + 100$s - 120$s;
+    grande := 4$s / 0$s;
+end

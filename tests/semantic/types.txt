@@ -1,0 +1,17 @@
+// Tema 33: los cuatro ejemplos del enunciado (dos validos y dos con error) y otros casos
+// de error: tosf sobre un singlef, asignar un shortint a un singlef sin tosf y comparar tipos distintos.
+prueba
+shortint a, b;
+singlef z, y, x;
+begin
+    z := tosf(a + b);
+    z := tosf(a) + y;
+    z := z + a + b;
+    a := x + y;
+    z := tosf(z);
+    z := a * b;
+    if (a < y)
+        a := 1$s;
+    end_if;
+    y := -2.5 / z - tosf(-3$s);
+end

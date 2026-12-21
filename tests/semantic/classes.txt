@@ -1,0 +1,62 @@
+// Tema 24: ca y cb tienen el mismo codigo y la misma estructura, asi que sus objetos se pueden asignar.
+// cc tiene el mismo codigo con otra estructura y cd otro codigo: dan error. Tambien metodos mal usados
+// y objetos donde no van: en un pout, en un ret y como parametro de una funcion.
+prueba
+class ca c10
+begin
+    shortint a;
+    shortint m(shortint pa)
+    begin
+        a := pa;
+        ret(a + z);
+    end;
+    shortint z;
+end;
+class cb c10
+begin
+    shortint x;
+    shortint y;
+    singlef escala(singlef f)
+    begin
+        ret(f);
+    end;
+end;
+class cc c10
+begin
+    shortint x;
+    singlef y;
+end;
+class cd c20
+begin
+    shortint x;
+    shortint y;
+    shortint m(shortint p)
+    begin
+        ret(p);
+    end;
+    shortint m(shortint q)
+    begin
+        ret(q);
+    end;
+end;
+ca o1;
+cb o2;
+cd o3;
+shortint n;
+shortint function f(shortint x)
+begin
+    ret(o1);
+end;
+begin
+    o1 := o2;
+    o1 := o3;
+    n := o1.m(5$s);
+    n := o1.noexiste(5$s);
+    n := o1.m(5$s, 6$s);
+    n := o1.m(2.5);
+    n := o1 + 1$s;
+    o1 := 3$s;
+    n := o2;
+    pout(o1);
+    n := f(o1);
+end

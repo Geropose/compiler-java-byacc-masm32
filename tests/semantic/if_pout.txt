@@ -1,0 +1,29 @@
+// Ifs anidados, con y sin else, adentro de una funcion y en el programa principal,
+// y pout de cadenas y de expresiones. No tiene errores.
+prueba
+shortint a, b;
+shortint function maximo(shortint x)
+begin
+    if (x > a)
+        a := x;
+    else
+        if (x == a)
+            pout("iguales");
+        end_if;
+    end_if;
+    ret(a);
+end
+begin
+    a := 1$s;
+    if (a < b)
+    begin
+        if (b > 10$s)
+            b := 10$s;
+        end_if;
+        pout(a + b);
+    end
+    else
+        pout("menor o igual");
+    end_if;
+    pout(b);
+end

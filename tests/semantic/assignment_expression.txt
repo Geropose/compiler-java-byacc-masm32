@@ -1,0 +1,25 @@
+// Tema 17: los ocho ejemplos validos del enunciado, con nuestros tipos. Donde aparece 3.0
+// o 3.1 usamos variables singlef. No tiene errores.
+prueba
+shortint a, b, c, d, e;
+singlef r, s;
+singlef function f(singlef p)
+begin
+    ret(p);
+end
+begin
+    a := b = (2$s);
+    s := f(r = (3.0));
+    a := b = (c + d) * e = (c / 3$s);
+    a := b = (2$s + d);
+    if (a = (3$s) == 3$s)
+        a := 1$s;
+    end_if;
+    if (a = (b) != 3$s)
+        a := 2$s;
+    end_if;
+    if (r = (s + s) == 3.1)
+        a := 3$s;
+    end_if;
+    a := b + c = (4$s);
+end

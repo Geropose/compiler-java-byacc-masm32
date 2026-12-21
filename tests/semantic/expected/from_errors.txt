@@ -1,0 +1,45 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( POUT , r:prueba , - )
+1   ( POUT , i:prueba , - )
+2   ( POUT , i:prueba , - )
+3   ( POUT , i:prueba , - )
+4   ( POUT , i:prueba , - )
+5   ( POUT , i:prueba , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( POUT , r:prueba , - )
+1   ( POUT , i:prueba , - )
+2   ( POUT , i:prueba , - )
+3   ( POUT , i:prueba , - )
+4   ( POUT , i:prueba , - )
+5   ( POUT , i:prueba , - )
+
+ERRORES
+Linea 8: ERROR SEMANTICO - la variable de control del from tiene que ser shortint.
+Linea 10: ERROR SEMANTICO - el valor final del from tiene que ser una constante entera.
+Linea 12: ERROR SEMANTICO - la variable n no fue declarada.
+Linea 14: ERROR SEMANTICO - c es una variable comptime y no se puede usar como variable de control del from.
+Linea 16: ERROR SEMANTICO - el paso del bucle from debe ser estrictamente positivo.
+Linea 18: ERROR SEMANTICO - el paso del bucle from debe ser estrictamente positivo.
+
+WARNINGS
+(ninguno)
+
+No se genera codigo Assembler por errores de compilacion.
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+-1$s | constante | shortint | -1
+0$s | constante | shortint | 0
+1$s | constante | shortint | 1
+5$s | constante | shortint | 5
+5.0 | constante | singlef | 5.0
+c:prueba | variable comptime | shortint | -
+i:prueba | variable | shortint | -
+prueba | nombre de programa | - | -
+r:prueba | variable | singlef | -
+Total de simbolos: 9

@@ -1,0 +1,27 @@
+// Reduccion Simple: cuentas entre constantes que se reducen (tambien encadenadas y con singlef) y otras con
+// variables que quedan. En el if, en el from y despues de cada uno hay una cuenta reducible justo donde cae
+// un salto, para ver que los BF y BI siguen apuntando bien despues de renumerar. Tambien adentro de una funcion.
+prueba
+shortint a, b, i;
+singlef r;
+shortint function f(shortint p)
+begin
+    ret(p + 2$s * 3$s);
+end;
+begin
+    a := 2$s * 3$s * b;
+    a := 2$s * 3$s * 4$s;
+    r := 1.5 * 2.0;
+    a := b + 1$s;
+    a := 10$s - 4$s / 2$s;
+    if (a > 1$s)
+        a := 5$s + 5$s;
+    else
+        a := 1$s + 1$s;
+    end_if;
+    b := 2$s + 3$s;
+    from i := 1$s to 4$s by 1$s repeat
+        a := a + 2$s * 2$s;
+    b := 7$s * 1$s;
+    a := f(1$s + 1$s);
+end

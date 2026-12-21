@@ -1,0 +1,8 @@
+// Una variable a y la cadena "a": tienen que quedar como dos entradas distintas en la tabla.
+prueba
+shortint a;
+begin
+    a := 5$s;
+    pout("a");
+    pout(a);
+end

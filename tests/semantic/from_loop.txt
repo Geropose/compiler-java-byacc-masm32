@@ -1,0 +1,20 @@
+// Bucles from: uno ascendente con una sola sentencia, uno descendente con begin-end,
+// uno que arranca en un negativo y dos anidados. No tiene errores.
+prueba
+shortint i, j, k, suma;
+begin
+    suma := 0$s;
+    from i := 1$s to 10$s by 1$s repeat
+        suma := suma + i;
+    from j := 10$s to 0$s by 2$s repeat
+    begin
+        suma := suma - j;
+        pout(j);
+    end;
+    from k := -5$s to 5$s by 3$s repeat
+        pout(k);
+    from i := 0$s to 3$s by 1$s repeat
+        from j := 3$s to 0$s by 1$s repeat
+            suma := suma + i * j;
+    pout(suma);
+end

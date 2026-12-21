@@ -1,0 +1,61 @@
+// Tema 30: base y otra tienen un metodo mostrar con distinto parametro. hija hereda de nieta (que hereda de base)
+// y de otra, asi que encuentra el mostrar de base; doble hereda de otra y de base, asi que encuentra el de otra.
+// Tambien atributos heredados por nombre y por posicion, y extends de la misma clase y de una que no existe.
+prueba
+class base c01
+begin
+    shortint valor;
+    shortint mostrar(shortint p)
+    begin
+        ret(p);
+    end;
+end;
+class otra c02
+begin
+    shortint version;
+    singlef mostrar(singlef q)
+    begin
+        ret(q);
+    end;
+end;
+class nieta c03
+begin
+    shortint extra;
+    extends base;
+end;
+class hija c04
+begin
+    shortint propio;
+    extends nieta, otra;
+    shortint usar(shortint x)
+    begin
+        valor := valor + x;
+        version := x;
+        ret(propio);
+    end;
+end;
+class doble c05
+begin
+    extends otra, base;
+end;
+class mala c06
+begin
+    shortint a;
+    extends mala, noexiste;
+end;
+hija h;
+doble d;
+shortint n;
+singlef s;
+begin
+    n := h.mostrar(5$s);
+    n := h.usar(1$s);
+    s := d.mostrar(2.5);
+    s := d.mostrar(5$s);
+    h[0$s] := 1$s;
+    h[1$s] := 2$s;
+    h[2$s] := 3$s;
+    h[3$s] := 4$s;
+    h[4$s] := 5$s;
+    n := h.noexiste(1$s);
+end

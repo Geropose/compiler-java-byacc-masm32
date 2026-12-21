@@ -1,0 +1,70 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 1$s )
+1   ( := , x:prueba:f , a:prueba )
+2   ( CALL , f:prueba , - )
+3   ( := , a:prueba , [2] )
+4   ( := , a:prueba , global:prueba )
+
+FUNCION f:prueba
+0   ( RET , 0$s , - )
+
+FUNCION g:prueba
+0   ( RET , 0$s , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 1$s )
+1   ( := , x:prueba:f , a:prueba )
+2   ( CALL , f:prueba , - )
+3   ( := , a:prueba , [2] )
+4   ( := , a:prueba , global:prueba )
+
+FUNCION f:prueba
+0   ( RET , 0$s , - )
+
+FUNCION g:prueba
+0   ( RET , 0$s , - )
+
+ERRORES
+Linea 8: ERROR SEMANTICO - la variable global no fue declarada.
+Linea 12: ERROR SEMANTICO - la variable local no fue declarada.
+Linea 18: ERROR SEMANTICO - a es una variable y no se puede usar como clase.
+Linea 20: ERROR SEMANTICO - la clase calculadora no fue declarada.
+Linea 22: ERROR SEMANTICO - la variable noexiste no fue declarada.
+Linea 23: ERROR SEMANTICO - la funcion h no fue declarada.
+Linea 24: ERROR SEMANTICO - f es una funcion y no se puede usar como variable.
+Linea 25: ERROR SEMANTICO - f es una funcion y no se puede usar como variable.
+Linea 26: ERROR SEMANTICO - a es una variable y no se puede usar como funcion.
+Linea 27: ERROR SEMANTICO - a es una variable y no se puede usar como objeto.
+Linea 28: ERROR SEMANTICO - f es una funcion y no se puede usar como variable de control del from.
+
+WARNINGS
+(ninguno)
+
+No se genera codigo Assembler por errores de compilacion.
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+0$s | constante | shortint | 0
+1$s | constante | shortint | 1
+2$s | constante | shortint | 2
+3$s | constante | shortint | 3
+a:prueba | variable | shortint | -
+c2:prueba | objeto | - | -
+caja:prueba | clase | - | -
+    codigo: c1
+    atributos: lado:prueba:caja (shortint)
+f:prueba | funcion | shortint | -
+    parametros: x:prueba:f (shortint)
+g:prueba | funcion | shortint | -
+    parametros: y:prueba:g (shortint)
+global:prueba | variable | shortint | -
+lado:prueba:caja | atributo | shortint | -
+local:prueba:f | variable | shortint | -
+prueba | nombre de programa | - | -
+x:prueba:f | parametro | shortint | -
+y:prueba:g | parametro | shortint | -
+Total de simbolos: 15

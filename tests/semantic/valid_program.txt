@@ -1,0 +1,59 @@
+// Programa completo con todos nuestros temas juntos (14, 17, 21, 22, 24, 29, 30 y 33). No tiene que dar
+// ningun error: se ven los tercetos del programa, de las dos funciones y del metodo.
+completo
+comptime shortint tope;
+shortint i, a, b, n;
+singlef r, s;
+shortint function doble(shortint x)
+begin
+    ret(x * 2$s);
+end;
+auto function mitad(shortint y)
+begin
+    if (y > 0$s)
+        ret(tosf(y) / 2.0);
+    end_if;
+    ret(y);
+end;
+class punto c10
+begin
+    shortint px, py;
+    shortint mover(shortint d)
+    begin
+        px := px + d;
+        ret(px);
+    end;
+end;
+class coord c10
+begin
+    shortint cx, cy;
+end;
+class punto3 c20
+begin
+    shortint pz;
+    extends punto;
+end;
+punto p1;
+coord k1;
+punto3 q1;
+begin
+    tope := 5$s;
+    tope := tope * 2$s;
+    a := 3$s;
+    b := a = (a + 1$s) * 2$s;
+    r := tosf(b) + 1.5;
+    s := mitad(a);
+    n := doble(tope);
+    p1 := k1;
+    p1[0$s] := 1$s;
+    n := q1.mover(4$s);
+    q1[2$s] := tope;
+    from i := 0$s to 2$s by 1$s repeat
+        p1[i] := i;
+    if (r >= s)
+        pout("r es mayor o igual");
+    else
+        pout(r);
+    end_if;
+    pout(n);
+end

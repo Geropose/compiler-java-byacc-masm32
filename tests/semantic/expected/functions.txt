@@ -1,0 +1,157 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , x:prueba:doble , b:prueba )
+1   ( CALL , doble:prueba , - )
+2   ( := , a:prueba , [1] )
+3   ( := , x:prueba:promedio , a:prueba )
+4   ( := , y:prueba:promedio , r:prueba )
+5   ( CALL , promedio:prueba , - )
+6   ( := , r:prueba , [5] )
+7   ( TOSF , a:prueba , - )
+8   ( := , x:prueba:promedio , a:prueba )
+9   ( := , y:prueba:promedio , [7] )
+10  ( CALL , promedio:prueba , - )
+11  ( := , r:prueba , [10] )
+12  ( := , w:prueba:sinret , r:prueba )
+13  ( CALL , sinret:prueba , - )
+14  ( := , r:prueba , [13] )
+15  ( := , n:prueba:mixta , a:prueba )
+16  ( CALL , mixta:prueba , - )
+17  ( := , n:prueba:mixta , a:prueba )
+18  ( CALL , mixta:prueba , - )
+19  ( := , r:prueba , [18] )
+20  ( RET , a:prueba , - )
+
+FUNCION doble:prueba
+0   ( * , x:prueba:doble , 2$s )
+1   ( RET , [0] , - )
+2   ( RET , 0$s , - )
+
+FUNCION promedio:prueba
+0   ( := , z:prueba:promedio:mitad , x:prueba:promedio )
+1   ( CALL , mitad:prueba:promedio , - )
+2   ( TOSF , [1] , - )
+3   ( + , [2] , y:prueba:promedio )
+4   ( RET , [3] , - )
+5   ( RET , 0.0 , - )
+
+FUNCION mitad:prueba:promedio
+0   ( / , z:prueba:promedio:mitad , 2$s )
+1   ( RET , [0] , - )
+2   ( RET , 0$s , - )
+
+FUNCION sinret:prueba
+0   ( POUT , w:prueba:sinret , - )
+1   ( RET , 0.0 , - )
+
+FUNCION AUTO mixta:prueba
+0   ( > , n:prueba:mixta , 0$s )
+1   ( BF , [0] , [4] )
+2   ( RET , n:prueba:mixta , - )
+3   ( BI , [5] , - )
+4   ( RET , 1.5 , - )
+5   ( RET , 0.0 , - )
+
+FUNCION AUTO siempre:prueba
+(sin tercetos)
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , x:prueba:doble , b:prueba )
+1   ( CALL , doble:prueba , - )
+2   ( := , a:prueba , [1] )
+3   ( := , x:prueba:promedio , a:prueba )
+4   ( := , y:prueba:promedio , r:prueba )
+5   ( CALL , promedio:prueba , - )
+6   ( := , r:prueba , [5] )
+7   ( TOSF , a:prueba , - )
+8   ( := , x:prueba:promedio , a:prueba )
+9   ( := , y:prueba:promedio , [7] )
+10  ( CALL , promedio:prueba , - )
+11  ( := , r:prueba , [10] )
+12  ( := , w:prueba:sinret , r:prueba )
+13  ( CALL , sinret:prueba , - )
+14  ( := , r:prueba , [13] )
+15  ( := , n:prueba:mixta , a:prueba )
+16  ( CALL , mixta:prueba , - )
+17  ( := , n:prueba:mixta , a:prueba )
+18  ( CALL , mixta:prueba , - )
+19  ( := , r:prueba , [18] )
+20  ( RET , a:prueba , - )
+
+FUNCION doble:prueba
+0   ( * , x:prueba:doble , 2$s )
+1   ( RET , [0] , - )
+2   ( RET , 0$s , - )
+
+FUNCION promedio:prueba
+0   ( := , z:prueba:promedio:mitad , x:prueba:promedio )
+1   ( CALL , mitad:prueba:promedio , - )
+2   ( TOSF , [1] , - )
+3   ( + , [2] , y:prueba:promedio )
+4   ( RET , [3] , - )
+5   ( RET , 0.0 , - )
+
+FUNCION mitad:prueba:promedio
+0   ( / , z:prueba:promedio:mitad , 2$s )
+1   ( RET , [0] , - )
+2   ( RET , 0$s , - )
+
+FUNCION sinret:prueba
+0   ( POUT , w:prueba:sinret , - )
+1   ( RET , 0.0 , - )
+
+FUNCION AUTO mixta:prueba
+0   ( > , n:prueba:mixta , 0$s )
+1   ( BF , [0] , [4] )
+2   ( RET , n:prueba:mixta , - )
+3   ( BI , [5] , - )
+4   ( RET , 1.5 , - )
+5   ( RET , 0.0 , - )
+
+FUNCION AUTO siempre:prueba
+(sin tercetos)
+
+ERRORES
+Linea 32: ERROR SEMANTICO - no se puede invocar una auto function dentro de su cuerpo porque todavia no se conoce su tipo de retorno.
+Linea 37: ERROR SEMANTICO - doble recibe 1 parametro y se le pasan 2.
+Linea 38: ERROR SEMANTICO - el parametro 2 de promedio es singlef: falta la conversion tosf.
+Linea 41: ERROR SEMANTICO - no se puede asignar un singlef a un shortint.
+
+WARNINGS
+(ninguno)
+
+No se genera codigo Assembler por errores de compilacion.
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+0$s | constante | shortint | 0
+0.0 | constante | singlef | 0.0
+1.5 | constante | singlef | 1.5
+2$s | constante | shortint | 2
+a:prueba | variable | shortint | -
+b:prueba | variable | shortint | -
+doble:prueba | funcion | shortint | -
+    parametros: x:prueba:doble (shortint)
+mitad:prueba:promedio | funcion | shortint | -
+    parametros: z:prueba:promedio:mitad (shortint)
+mixta:prueba | funcion auto | singlef | -
+    parametros: n:prueba:mixta (shortint)
+n:prueba:mixta | parametro | shortint | -
+n:prueba:siempre | parametro | shortint | -
+promedio:prueba | funcion | singlef | -
+    parametros: x:prueba:promedio (shortint), y:prueba:promedio (singlef)
+prueba | nombre de programa | - | -
+r:prueba | variable | singlef | -
+siempre:prueba | funcion auto | - | -
+    parametros: n:prueba:siempre (shortint)
+sinret:prueba | funcion | singlef | -
+    parametros: w:prueba:sinret (singlef)
+w:prueba:sinret | parametro | singlef | -
+x:prueba:doble | parametro | shortint | -
+x:prueba:promedio | parametro | shortint | -
+y:prueba:promedio | parametro | singlef | -
+z:prueba:promedio:mitad | parametro | shortint | -
+Total de simbolos: 21

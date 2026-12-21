@@ -1,0 +1,32 @@
+// Usos de identificadores: no declarados, no visibles, declarados despues de usarse,
+// y nombres usados donde no corresponde. Las dos ultimas asignaciones estan bien.
+prueba
+shortint a;
+shortint function f(shortint x)
+    shortint local;
+begin
+    ret(x + global);
+end
+shortint function g(shortint y)
+begin
+    ret(local);
+end
+shortint global;
+class caja c1
+begin
+    shortint lado;
+    extends a;
+end;
+calculadora c2;
+begin
+    a := noexiste;
+    a := h(1$s);
+    f := 2$s;
+    a := f + 1$s;
+    a := a(3$s);
+    a[0$s] := 1$s;
+    from f := 1$s to 3$s by 1$s repeat
+        a := 1$s;
+    a := f(a);
+    a := global;
+end
