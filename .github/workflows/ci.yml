@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      # Installs the parser generator as /usr/bin/byaccj
+      - name: Install BYACC/J
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y byacc-j
+
+      - name: Build
+        run: ./build.sh
+
+      # Compares the compiler output and the generated assembly with the
+      # expected files. The assembly targets MASM32, which only runs on
+      # Windows, so the programs are not assembled or run here.
+      - name: Run tests
+        run: ./run-tests.sh
+
+      - name: Upload test output
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-output
+          path: build/test-output
