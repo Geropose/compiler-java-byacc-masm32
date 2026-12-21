@@ -1,0 +1,39 @@
+// If y from anidados. El from de afuera toma i = 1, 2 y 3 y el de adentro j = 2 y 1. Para cada par
+// dice si i + j es "par" o "impar", y cuando i vale 2 tambien muestra i * j. Queda:
+// impar, par, par, 4, impar, 2, impar, par. Despues imprime 3, que es cuantos pares hubo.
+// Al final duplica x tres veces (de 0.5 a 4.0) y por los if anidados sale "x llego a 4".
+prueba
+shortint i, j, s, pares;
+singlef x;
+begin
+    pares := 0$s;
+    from i := 1$s to 4$s by 1$s repeat
+        from j := 2$s to 0$s by 1$s repeat
+        begin
+            s := i + j;
+            if (s / 2$s * 2$s == s)
+            begin
+                pout("par");
+                pares := pares + 1$s;
+            end
+            else
+                pout("impar");
+            end_if;
+            if (i == 2$s)
+                pout(i * j);
+            end_if;
+        end;
+    pout(pares);
+    x := 0.5;
+    from i := 3$s to 0$s by 1$s repeat
+        x := x * 2.0;
+    if (x > 3.0)
+        if (x == 4.0)
+            pout("x llego a 4");
+        else
+            pout("NO: x no es 4");
+        end_if;
+    else
+        pout("NO: x no paso de 3");
+    end_if;
+end

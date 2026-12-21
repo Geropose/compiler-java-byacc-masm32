@@ -1,0 +1,17 @@
+// Recursion directa: f se llama a si misma cuando n es mayor que 0. Se ve "entra a f con" y 3
+// de la primera llamada, y en la segunda sale el error de recursion.
+prueba
+shortint r;
+shortint function f(shortint n)
+begin
+    pout("entra a f con");
+    pout(n);
+    if (n > 0$s)
+        ret(f(n - 1$s));
+    end_if;
+    ret(0$s);
+end;
+begin
+    r := f(3$s);
+    pout("NO: despues del error");
+end

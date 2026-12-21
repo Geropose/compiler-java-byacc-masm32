@@ -1,0 +1,28 @@
+// Cuentas con variables, para que se hagan en ejecucion y no al compilar.
+// Con shortint salen 17, 3, 14, -12 y -1 (la division corta hacia el cero: -4 / 3 da -1).
+// Con singlef salen 4.500000, 2.500000, 6.250000 y -0.750000.
+prueba
+shortint a, b, c, r;
+singlef x, y, z;
+begin
+    a := 5$s;
+    b := 3$s;
+    c := -4$s;
+    r := a + b * 4$s;
+    pout(r);
+    r := a * b / 4$s;
+    pout(r);
+    r := a - b - c * 3$s;
+    pout(r);
+    pout(c * b);
+    pout(c / b);
+    x := 2.5;
+    y := 0.5;
+    z := x + y * 4.0;
+    pout(z);
+    z := x / y - x;
+    pout(z);
+    pout(x * x);
+    z := y - x / 2.0;
+    pout(z);
+end

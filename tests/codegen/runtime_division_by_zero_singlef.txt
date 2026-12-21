@@ -1,0 +1,14 @@
+// Lo mismo con singlef: 3.0 / 2.0 imprime 1.500000, despues sale "ahora 3.0 / 0.0" y la segunda
+// division termina el programa con el error de division por cero.
+prueba
+singlef x, y, z;
+begin
+    x := 3.0;
+    y := 2.0;
+    z := x / y;
+    pout(z);
+    y := 0.0;
+    pout("ahora 3.0 / 0.0");
+    z := x / y;
+    pout("NO: despues del error");
+end

@@ -1,0 +1,9 @@
+entra a f con
+2
+entra a g
+entra a f con
+1
+entra a g
+entra a f con
+0
+termino

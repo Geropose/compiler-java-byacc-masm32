@@ -1,0 +1,102 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 15$s )
+1   ( POUT , a:prueba , - )
+2   ( TOSF , 15$s , - )
+3   ( * , [2] , 1.5 )
+4   ( := , r:prueba , [3] )
+5   ( POUT , r:prueba , - )
+6   ( := , c:prueba , 4$s )
+7   ( + , c:prueba , 2$s )
+8   ( := , b:prueba , [7] )
+9   ( * , b:prueba , 3$s )
+10  ( := , a:prueba , [9] )
+11  ( POUT , a:prueba , - )
+12  ( POUT , b:prueba , - )
+13  ( - , a:prueba , b:prueba )
+14  ( := , c:prueba , [13] )
+15  ( > , c:prueba , 10$s )
+16  ( BF , [15] , [18] )
+17  ( POUT , "c quedo en 12" , - )
+18  ( POUT , c:prueba , - )
+19  ( / , r:prueba , 3.0 )
+20  ( := , r:prueba , [19] )
+21  ( + , r:prueba , 0.5 )
+22  ( := , s:prueba , [21] )
+23  ( POUT , r:prueba , - )
+24  ( POUT , s:prueba , - )
+25  ( + , 30$s , 2$s )
+26  ( := , a:prueba , [25] )
+27  ( POUT , a:prueba , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 15$s )
+1   ( POUT , a:prueba , - )
+2   ( TOSF , 15$s , - )
+3   ( * , [2] , 1.5 )
+4   ( := , r:prueba , [3] )
+5   ( POUT , r:prueba , - )
+6   ( := , c:prueba , 4$s )
+7   ( + , c:prueba , 2$s )
+8   ( := , b:prueba , [7] )
+9   ( * , b:prueba , 3$s )
+10  ( := , a:prueba , [9] )
+11  ( POUT , a:prueba , - )
+12  ( POUT , b:prueba , - )
+13  ( - , a:prueba , b:prueba )
+14  ( := , c:prueba , [13] )
+15  ( > , c:prueba , 10$s )
+16  ( BF , [15] , [18] )
+17  ( POUT , "c quedo en 12" , - )
+18  ( POUT , c:prueba , - )
+19  ( / , r:prueba , 3.0 )
+20  ( := , r:prueba , [19] )
+21  ( + , r:prueba , 0.5 )
+22  ( := , s:prueba , [21] )
+23  ( POUT , r:prueba , - )
+24  ( POUT , s:prueba , - )
+25  ( := , a:prueba , 32$s )
+26  ( POUT , a:prueba , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/codegen/comptime_assignment_expression.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"c quedo en 12" | cadena | cadena | -
+0.5 | constante | singlef | 0.5
+1.5 | constante | singlef | 1.5
+10$s | constante | shortint | 10
+15$s | constante | shortint | 15
+2$s | constante | shortint | 2
+3$s | constante | shortint | 3
+3.0 | constante | singlef | 3.0
+30$s | constante | shortint | 30
+32$s | constante | shortint | 32
+4$s | constante | shortint | 4
+5$s | constante | shortint | 5
+@aux1 | auxiliar | singlef | -
+@aux2 | auxiliar | singlef | -
+@aux3 | auxiliar | shortint | -
+@aux4 | auxiliar | shortint | -
+@aux5 | auxiliar | shortint | -
+@aux6 | auxiliar | singlef | -
+@aux7 | auxiliar | singlef | -
+a:prueba | variable | shortint | -
+b:prueba | variable | shortint | -
+c:prueba | variable | shortint | -
+factor:prueba | variable comptime | singlef | 1.5
+lim:prueba | variable comptime | shortint | 30
+paso:prueba | variable comptime | shortint | 2
+prueba | nombre de programa | - | -
+r:prueba | variable | singlef | -
+s:prueba | variable | singlef | -
+Total de simbolos: 28

@@ -1,0 +1,123 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 5$s )
+1   ( := , b:prueba , 3$s )
+2   ( := , c:prueba , -4$s )
+3   ( * , b:prueba , 4$s )
+4   ( + , a:prueba , [3] )
+5   ( := , r:prueba , [4] )
+6   ( POUT , r:prueba , - )
+7   ( * , a:prueba , b:prueba )
+8   ( / , [7] , 4$s )
+9   ( := , r:prueba , [8] )
+10  ( POUT , r:prueba , - )
+11  ( - , a:prueba , b:prueba )
+12  ( * , c:prueba , 3$s )
+13  ( - , [11] , [12] )
+14  ( := , r:prueba , [13] )
+15  ( POUT , r:prueba , - )
+16  ( * , c:prueba , b:prueba )
+17  ( POUT , [16] , - )
+18  ( / , c:prueba , b:prueba )
+19  ( POUT , [18] , - )
+20  ( := , x:prueba , 2.5 )
+21  ( := , y:prueba , 0.5 )
+22  ( * , y:prueba , 4.0 )
+23  ( + , x:prueba , [22] )
+24  ( := , z:prueba , [23] )
+25  ( POUT , z:prueba , - )
+26  ( / , x:prueba , y:prueba )
+27  ( - , [26] , x:prueba )
+28  ( := , z:prueba , [27] )
+29  ( POUT , z:prueba , - )
+30  ( * , x:prueba , x:prueba )
+31  ( POUT , [30] , - )
+32  ( / , x:prueba , 2.0 )
+33  ( - , y:prueba , [32] )
+34  ( := , z:prueba , [33] )
+35  ( POUT , z:prueba , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 5$s )
+1   ( := , b:prueba , 3$s )
+2   ( := , c:prueba , -4$s )
+3   ( * , b:prueba , 4$s )
+4   ( + , a:prueba , [3] )
+5   ( := , r:prueba , [4] )
+6   ( POUT , r:prueba , - )
+7   ( * , a:prueba , b:prueba )
+8   ( / , [7] , 4$s )
+9   ( := , r:prueba , [8] )
+10  ( POUT , r:prueba , - )
+11  ( - , a:prueba , b:prueba )
+12  ( * , c:prueba , 3$s )
+13  ( - , [11] , [12] )
+14  ( := , r:prueba , [13] )
+15  ( POUT , r:prueba , - )
+16  ( * , c:prueba , b:prueba )
+17  ( POUT , [16] , - )
+18  ( / , c:prueba , b:prueba )
+19  ( POUT , [18] , - )
+20  ( := , x:prueba , 2.5 )
+21  ( := , y:prueba , 0.5 )
+22  ( * , y:prueba , 4.0 )
+23  ( + , x:prueba , [22] )
+24  ( := , z:prueba , [23] )
+25  ( POUT , z:prueba , - )
+26  ( / , x:prueba , y:prueba )
+27  ( - , [26] , x:prueba )
+28  ( := , z:prueba , [27] )
+29  ( POUT , z:prueba , - )
+30  ( * , x:prueba , x:prueba )
+31  ( POUT , [30] , - )
+32  ( / , x:prueba , 2.0 )
+33  ( - , y:prueba , [32] )
+34  ( := , z:prueba , [33] )
+35  ( POUT , z:prueba , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/codegen/expressions.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+-4$s | constante | shortint | -4
+0.5 | constante | singlef | 0.5
+2.0 | constante | singlef | 2.0
+2.5 | constante | singlef | 2.5
+3$s | constante | shortint | 3
+4$s | constante | shortint | 4
+4.0 | constante | singlef | 4.0
+5$s | constante | shortint | 5
+@aux1 | auxiliar | shortint | -
+@aux10 | auxiliar | singlef | -
+@aux11 | auxiliar | singlef | -
+@aux12 | auxiliar | singlef | -
+@aux13 | auxiliar | singlef | -
+@aux14 | auxiliar | singlef | -
+@aux15 | auxiliar | singlef | -
+@aux16 | auxiliar | singlef | -
+@aux2 | auxiliar | shortint | -
+@aux3 | auxiliar | shortint | -
+@aux4 | auxiliar | shortint | -
+@aux5 | auxiliar | shortint | -
+@aux6 | auxiliar | shortint | -
+@aux7 | auxiliar | shortint | -
+@aux8 | auxiliar | shortint | -
+@aux9 | auxiliar | shortint | -
+a:prueba | variable | shortint | -
+b:prueba | variable | shortint | -
+c:prueba | variable | shortint | -
+prueba | nombre de programa | - | -
+r:prueba | variable | shortint | -
+x:prueba | variable | singlef | -
+y:prueba | variable | singlef | -
+z:prueba | variable | singlef | -
+Total de simbolos: 32

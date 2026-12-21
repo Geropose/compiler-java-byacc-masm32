@@ -1,0 +1,45 @@
+// Herencia en diamante (tema 30): cd hereda de cb y de cc, y las dos heredan de ca. Asi d1 tiene
+// dos copias de ax: d1[2] (por cb) y d1[4] (por cc). Adentro de un metodo hay una sola ax y se
+// usa la primera segun el orden del extends, o sea d1[2]. Carga 1 y 99: el metodo de cb lee 1,
+// el de cc le suma 5 y devuelve 6. Al final d1[2] queda en 6 y d1[4] sigue en 99.
+prueba
+shortint n;
+class ca c11
+begin
+    shortint ax;
+end;
+class cb c12
+begin
+    shortint bx;
+    extends ca;
+    shortint leer(shortint z)
+    begin
+        ret(ax);
+    end;
+end;
+class cc c13
+begin
+    shortint cx;
+    extends ca;
+    shortint sumar(shortint z)
+    begin
+        ax := ax + z;
+        ret(ax);
+    end;
+end;
+class cd c14
+begin
+    shortint dx;
+    extends cb, cc;
+end;
+cd d1;
+begin
+    d1[2$s] := 1$s;
+    d1[4$s] := 99$s;
+    n := d1.leer(0$s);
+    pout(n);
+    n := d1.sumar(5$s);
+    pout(n);
+    pout(d1[2$s]);
+    pout(d1[4$s]);
+end

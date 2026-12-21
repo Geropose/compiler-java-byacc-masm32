@@ -1,0 +1,14 @@
+// Overflow en una suma de shortint. 100 + 27 todavia entra y muestra 127; 100 + 50 ya no.
+// Antes de esa suma imprime "ahora 100 + 50" y despues aparece el error de overflow en la suma.
+prueba
+shortint a, b, c;
+begin
+    a := 100$s;
+    b := 27$s;
+    c := a + b;
+    pout(c);
+    b := 50$s;
+    pout("ahora 100 + 50");
+    c := a + b;
+    pout("NO: despues del error");
+end

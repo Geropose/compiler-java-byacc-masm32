@@ -1,0 +1,23 @@
+// Recursion indirecta, que esta permitida: f llama a g (anidada en ella) y g vuelve a llamar a f
+// mientras n sea mayor que 0. Sale "entra a f con" 2, "entra a g", "entra a f con" 1, "entra a g",
+// "entra a f con" 0 y al final "termino". Solo se corta cuando una funcion se llama a si misma.
+prueba
+shortint r;
+shortint function f(shortint n)
+    shortint function g(shortint m)
+    begin
+        pout("entra a g");
+        ret(f(m));
+    end;
+begin
+    pout("entra a f con");
+    pout(n);
+    if (n > 0$s)
+        ret(g(n - 1$s));
+    end_if;
+    ret(0$s);
+end;
+begin
+    r := f(2$s);
+    pout("termino");
+end

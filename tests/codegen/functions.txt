@@ -1,0 +1,43 @@
+// Funciones con uno y dos parametros, una anidada, una singlef y una sin ret.
+// Imprime 7; despues "en afuera", "en adentro" y 50; despues 2.750000 y 22 (dos llamadas
+// usadas como parametros de otra). La ultima no tiene ret: imprime "en nada" y devuelve 0.
+prueba
+shortint n;
+singlef r;
+shortint function suma(shortint p, shortint q)
+begin
+    ret(p + q);
+end;
+shortint function doble(shortint x)
+begin
+    ret(x * 2$s);
+end;
+shortint function afuera(shortint v)
+    shortint function adentro(shortint w)
+    begin
+        pout("en adentro");
+        ret(w + 1$s);
+    end;
+begin
+    pout("en afuera");
+    ret(adentro(v) * 10$s);
+end;
+singlef function promedio(singlef f, singlef g)
+begin
+    ret(f / 2.0 + g / 2.0);
+end;
+shortint function nada(shortint z)
+begin
+    pout("en nada");
+end;
+begin
+    n := suma(3$s, 4$s);
+    pout(n);
+    n := afuera(4$s);
+    pout(n);
+    r := promedio(1.5, 4.0);
+    pout(r);
+    pout(suma(doble(5$s), doble(6$s)));
+    n := nada(9$s);
+    pout(n);
+end

@@ -1,0 +1,37 @@
+// tosf (tema 33) y la conversion implicita de la auto function (tema 21). Imprime 7.000000 y
+// 0.500000, y "b es negativo" porque tosf(b) da menos que 0.0. escala es singlef porque uno de
+// sus ret lo es, asi que con 7 el ret(n * 2$s) se convierte: 14.000000; con 20 da 5.000000.
+// siguiente queda shortint: 8. La ultima cuenta mezcla las dos y da 12.000000.
+prueba
+shortint a, b;
+singlef r;
+auto function escala(shortint n)
+begin
+    if (n > 10$s)
+        ret(tosf(n) / 4.0);
+    end_if;
+    ret(n * 2$s);
+end;
+auto function siguiente(shortint n)
+begin
+    ret(n + 1$s);
+end;
+begin
+    a := 7$s;
+    b := -3$s;
+    r := tosf(a);
+    pout(r);
+    r := tosf(a + b * 2$s) / 2.0;
+    pout(r);
+    if (tosf(b) < 0.0)
+        pout("b es negativo");
+    end_if;
+    r := escala(a);
+    pout(r);
+    r := escala(20$s);
+    pout(r);
+    a := siguiente(a);
+    pout(a);
+    r := tosf(siguiente(b)) * escala(b);
+    pout(r);
+end

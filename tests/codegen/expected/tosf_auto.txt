@@ -1,0 +1,158 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 7$s )
+1   ( := , b:prueba , -3$s )
+2   ( TOSF , a:prueba , - )
+3   ( := , r:prueba , [2] )
+4   ( POUT , r:prueba , - )
+5   ( * , b:prueba , 2$s )
+6   ( + , a:prueba , [5] )
+7   ( TOSF , [6] , - )
+8   ( / , [7] , 2.0 )
+9   ( := , r:prueba , [8] )
+10  ( POUT , r:prueba , - )
+11  ( TOSF , b:prueba , - )
+12  ( < , [11] , 0.0 )
+13  ( BF , [12] , [15] )
+14  ( POUT , "b es negativo" , - )
+15  ( := , n:prueba:escala , a:prueba )
+16  ( CALL , escala:prueba , - )
+17  ( := , r:prueba , [16] )
+18  ( POUT , r:prueba , - )
+19  ( := , n:prueba:escala , 20$s )
+20  ( CALL , escala:prueba , - )
+21  ( := , r:prueba , [20] )
+22  ( POUT , r:prueba , - )
+23  ( := , n:prueba:siguiente , a:prueba )
+24  ( CALL , siguiente:prueba , - )
+25  ( := , a:prueba , [24] )
+26  ( POUT , a:prueba , - )
+27  ( := , n:prueba:siguiente , b:prueba )
+28  ( CALL , siguiente:prueba , - )
+29  ( TOSF , [28] , - )
+30  ( := , n:prueba:escala , b:prueba )
+31  ( CALL , escala:prueba , - )
+32  ( * , [29] , [31] )
+33  ( := , r:prueba , [32] )
+34  ( POUT , r:prueba , - )
+
+FUNCION AUTO escala:prueba
+0   ( > , n:prueba:escala , 10$s )
+1   ( BF , [0] , [5] )
+2   ( TOSF , n:prueba:escala , - )
+3   ( / , [2] , 4.0 )
+4   ( RET , [3] , - )
+5   ( * , n:prueba:escala , 2$s )
+6   ( RET , [5] , - )
+7   ( RET , 0.0 , - )
+
+FUNCION AUTO siguiente:prueba
+0   ( + , n:prueba:siguiente , 1$s )
+1   ( RET , [0] , - )
+2   ( RET , 0$s , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 7$s )
+1   ( := , b:prueba , -3$s )
+2   ( TOSF , a:prueba , - )
+3   ( := , r:prueba , [2] )
+4   ( POUT , r:prueba , - )
+5   ( * , b:prueba , 2$s )
+6   ( + , a:prueba , [5] )
+7   ( TOSF , [6] , - )
+8   ( / , [7] , 2.0 )
+9   ( := , r:prueba , [8] )
+10  ( POUT , r:prueba , - )
+11  ( TOSF , b:prueba , - )
+12  ( < , [11] , 0.0 )
+13  ( BF , [12] , [15] )
+14  ( POUT , "b es negativo" , - )
+15  ( := , n:prueba:escala , a:prueba )
+16  ( CALL , escala:prueba , - )
+17  ( := , r:prueba , [16] )
+18  ( POUT , r:prueba , - )
+19  ( := , n:prueba:escala , 20$s )
+20  ( CALL , escala:prueba , - )
+21  ( := , r:prueba , [20] )
+22  ( POUT , r:prueba , - )
+23  ( := , n:prueba:siguiente , a:prueba )
+24  ( CALL , siguiente:prueba , - )
+25  ( := , a:prueba , [24] )
+26  ( POUT , a:prueba , - )
+27  ( := , n:prueba:siguiente , b:prueba )
+28  ( CALL , siguiente:prueba , - )
+29  ( TOSF , [28] , - )
+30  ( := , n:prueba:escala , b:prueba )
+31  ( CALL , escala:prueba , - )
+32  ( * , [29] , [31] )
+33  ( := , r:prueba , [32] )
+34  ( POUT , r:prueba , - )
+
+FUNCION AUTO escala:prueba
+0   ( > , n:prueba:escala , 10$s )
+1   ( BF , [0] , [5] )
+2   ( TOSF , n:prueba:escala , - )
+3   ( / , [2] , 4.0 )
+4   ( RET , [3] , - )
+5   ( * , n:prueba:escala , 2$s )
+6   ( RET , [5] , - )
+7   ( RET , 0.0 , - )
+
+FUNCION AUTO siguiente:prueba
+0   ( + , n:prueba:siguiente , 1$s )
+1   ( RET , [0] , - )
+2   ( RET , 0$s , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/codegen/tosf_auto.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"b es negativo" | cadena | cadena | -
+-3$s | constante | shortint | -3
+0$s | constante | shortint | 0
+0.0 | constante | singlef | 0.0
+1$s | constante | shortint | 1
+10$s | constante | shortint | 10
+2$s | constante | shortint | 2
+2.0 | constante | singlef | 2.0
+20$s | constante | shortint | 20
+3$s | constante | shortint | 3
+4.0 | constante | singlef | 4.0
+7$s | constante | shortint | 7
+@aux1 | auxiliar | singlef | -
+@aux10 | auxiliar | shortint | -
+@aux11 | auxiliar | singlef | -
+@aux12 | auxiliar | singlef | -
+@aux13 | auxiliar | singlef | -
+@aux14 | auxiliar | singlef | -
+@aux15 | auxiliar | singlef | -
+@aux16 | auxiliar | shortint | -
+@aux17 | auxiliar | shortint | -
+@aux2 | auxiliar | shortint | -
+@aux3 | auxiliar | shortint | -
+@aux4 | auxiliar | singlef | -
+@aux5 | auxiliar | singlef | -
+@aux6 | auxiliar | singlef | -
+@aux7 | auxiliar | singlef | -
+@aux8 | auxiliar | singlef | -
+@aux9 | auxiliar | shortint | -
+a:prueba | variable | shortint | -
+b:prueba | variable | shortint | -
+escala:prueba | funcion auto | singlef | -
+    parametros: n:prueba:escala (shortint)
+n:prueba:escala | parametro | shortint | -
+n:prueba:siguiente | parametro | shortint | -
+prueba | nombre de programa | - | -
+r:prueba | variable | singlef | -
+siguiente:prueba | funcion auto | shortint | -
+    parametros: n:prueba:siguiente (shortint)
+Total de simbolos: 37

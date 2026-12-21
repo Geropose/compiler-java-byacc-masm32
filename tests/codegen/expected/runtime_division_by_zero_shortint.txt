@@ -1,0 +1,50 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 10$s )
+1   ( := , b:prueba , 2$s )
+2   ( / , a:prueba , b:prueba )
+3   ( := , c:prueba , [2] )
+4   ( POUT , c:prueba , - )
+5   ( := , b:prueba , 0$s )
+6   ( POUT , "ahora 10 / 0" , - )
+7   ( / , a:prueba , b:prueba )
+8   ( := , c:prueba , [7] )
+9   ( POUT , "NO: despues del error" , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 10$s )
+1   ( := , b:prueba , 2$s )
+2   ( / , a:prueba , b:prueba )
+3   ( := , c:prueba , [2] )
+4   ( POUT , c:prueba , - )
+5   ( := , b:prueba , 0$s )
+6   ( POUT , "ahora 10 / 0" , - )
+7   ( / , a:prueba , b:prueba )
+8   ( := , c:prueba , [7] )
+9   ( POUT , "NO: despues del error" , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/codegen/runtime_division_by_zero_shortint.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"NO: despues del error" | cadena | cadena | -
+"ahora 10 / 0" | cadena | cadena | -
+0$s | constante | shortint | 0
+10$s | constante | shortint | 10
+2$s | constante | shortint | 2
+@aux1 | auxiliar | shortint | -
+@aux2 | auxiliar | shortint | -
+a:prueba | variable | shortint | -
+b:prueba | variable | shortint | -
+c:prueba | variable | shortint | -
+prueba | nombre de programa | - | -
+Total de simbolos: 11

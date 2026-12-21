@@ -1,0 +1,15 @@
+// Overflow en un producto de singlef. 2.5 * 4.0 sale bien (10.000000). Despues avisa
+// "ahora 1.0s20 * 1.0s20", y como 1.0s40 no entra en un singlef el programa se corta ahi.
+prueba
+singlef x, y, z;
+begin
+    x := 2.5;
+    y := 4.0;
+    z := x * y;
+    pout(z);
+    x := 1.0s20;
+    y := 1.0s20;
+    pout("ahora 1.0s20 * 1.0s20");
+    z := x * y;
+    pout("NO: despues del error");
+end

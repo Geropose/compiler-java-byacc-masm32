@@ -1,0 +1,3 @@
+5
+ahora 10 / 0
+Error en ejecucion: division por cero

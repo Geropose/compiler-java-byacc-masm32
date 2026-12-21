@@ -1,0 +1,52 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , x:prueba , 2.5 )
+1   ( := , y:prueba , 4.0 )
+2   ( * , x:prueba , y:prueba )
+3   ( := , z:prueba , [2] )
+4   ( POUT , z:prueba , - )
+5   ( := , x:prueba , 1.0s20 )
+6   ( := , y:prueba , 1.0s20 )
+7   ( POUT , "ahora 1.0s20 * 1.0s20" , - )
+8   ( * , x:prueba , y:prueba )
+9   ( := , z:prueba , [8] )
+10  ( POUT , "NO: despues del error" , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , x:prueba , 2.5 )
+1   ( := , y:prueba , 4.0 )
+2   ( * , x:prueba , y:prueba )
+3   ( := , z:prueba , [2] )
+4   ( POUT , z:prueba , - )
+5   ( := , x:prueba , 1.0s20 )
+6   ( := , y:prueba , 1.0s20 )
+7   ( POUT , "ahora 1.0s20 * 1.0s20" , - )
+8   ( * , x:prueba , y:prueba )
+9   ( := , z:prueba , [8] )
+10  ( POUT , "NO: despues del error" , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/codegen/runtime_overflow_product.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"NO: despues del error" | cadena | cadena | -
+"ahora 1.0s20 * 1.0s20" | cadena | cadena | -
+1.0s20 | constante | singlef | 1.0E20
+2.5 | constante | singlef | 2.5
+4.0 | constante | singlef | 4.0
+@aux1 | auxiliar | singlef | -
+@aux2 | auxiliar | singlef | -
+prueba | nombre de programa | - | -
+x:prueba | variable | singlef | -
+y:prueba | variable | singlef | -
+z:prueba | variable | singlef | -
+Total de simbolos: 11

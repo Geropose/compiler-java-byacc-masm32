@@ -1,0 +1,3 @@
+entra a f con
+3
+Error en ejecucion: una funcion no puede invocarse a si misma

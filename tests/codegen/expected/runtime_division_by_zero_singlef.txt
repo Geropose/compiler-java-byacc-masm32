@@ -1,0 +1,50 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , x:prueba , 3.0 )
+1   ( := , y:prueba , 2.0 )
+2   ( / , x:prueba , y:prueba )
+3   ( := , z:prueba , [2] )
+4   ( POUT , z:prueba , - )
+5   ( := , y:prueba , 0.0 )
+6   ( POUT , "ahora 3.0 / 0.0" , - )
+7   ( / , x:prueba , y:prueba )
+8   ( := , z:prueba , [7] )
+9   ( POUT , "NO: despues del error" , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , x:prueba , 3.0 )
+1   ( := , y:prueba , 2.0 )
+2   ( / , x:prueba , y:prueba )
+3   ( := , z:prueba , [2] )
+4   ( POUT , z:prueba , - )
+5   ( := , y:prueba , 0.0 )
+6   ( POUT , "ahora 3.0 / 0.0" , - )
+7   ( / , x:prueba , y:prueba )
+8   ( := , z:prueba , [7] )
+9   ( POUT , "NO: despues del error" , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/codegen/runtime_division_by_zero_singlef.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"NO: despues del error" | cadena | cadena | -
+"ahora 3.0 / 0.0" | cadena | cadena | -
+0.0 | constante | singlef | 0.0
+2.0 | constante | singlef | 2.0
+3.0 | constante | singlef | 3.0
+@aux1 | auxiliar | singlef | -
+@aux2 | auxiliar | singlef | -
+prueba | nombre de programa | - | -
+x:prueba | variable | singlef | -
+y:prueba | variable | singlef | -
+z:prueba | variable | singlef | -
+Total de simbolos: 11

@@ -1,0 +1,50 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 100$s )
+1   ( := , b:prueba , 27$s )
+2   ( + , a:prueba , b:prueba )
+3   ( := , c:prueba , [2] )
+4   ( POUT , c:prueba , - )
+5   ( := , b:prueba , 50$s )
+6   ( POUT , "ahora 100 + 50" , - )
+7   ( + , a:prueba , b:prueba )
+8   ( := , c:prueba , [7] )
+9   ( POUT , "NO: despues del error" , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , a:prueba , 100$s )
+1   ( := , b:prueba , 27$s )
+2   ( + , a:prueba , b:prueba )
+3   ( := , c:prueba , [2] )
+4   ( POUT , c:prueba , - )
+5   ( := , b:prueba , 50$s )
+6   ( POUT , "ahora 100 + 50" , - )
+7   ( + , a:prueba , b:prueba )
+8   ( := , c:prueba , [7] )
+9   ( POUT , "NO: despues del error" , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/codegen/runtime_overflow_sum.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"NO: despues del error" | cadena | cadena | -
+"ahora 100 + 50" | cadena | cadena | -
+100$s | constante | shortint | 100
+27$s | constante | shortint | 27
+50$s | constante | shortint | 50
+@aux1 | auxiliar | shortint | -
+@aux2 | auxiliar | shortint | -
+a:prueba | variable | shortint | -
+b:prueba | variable | shortint | -
+c:prueba | variable | shortint | -
+prueba | nombre de programa | - | -
+Total de simbolos: 11

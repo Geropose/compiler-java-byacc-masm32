@@ -1,0 +1,112 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( [] , d1:prueba , 2$s )
+1   ( := , [0] , 1$s )
+2   ( [] , d1:prueba , 4$s )
+3   ( := , [2] , 99$s )
+4   ( := , z:prueba:cb:leer , 0$s )
+5   ( CALL , leer:prueba:cb , d1:prueba )
+6   ( := , n:prueba , [5] )
+7   ( POUT , n:prueba , - )
+8   ( := , z:prueba:cc:sumar , 5$s )
+9   ( CALL , sumar:prueba:cc , d1:prueba )
+10  ( := , n:prueba , [9] )
+11  ( POUT , n:prueba , - )
+12  ( [] , d1:prueba , 2$s )
+13  ( POUT , [12] , - )
+14  ( [] , d1:prueba , 4$s )
+15  ( POUT , [14] , - )
+
+METODO leer:prueba:cb
+0   ( RET , ax:prueba:ca , - )
+1   ( RET , 0$s , - )
+
+METODO sumar:prueba:cc
+0   ( + , ax:prueba:ca , z:prueba:cc:sumar )
+1   ( := , ax:prueba:ca , [0] )
+2   ( RET , ax:prueba:ca , - )
+3   ( RET , 0$s , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( [] , d1:prueba , 2$s )
+1   ( := , [0] , 1$s )
+2   ( [] , d1:prueba , 4$s )
+3   ( := , [2] , 99$s )
+4   ( := , z:prueba:cb:leer , 0$s )
+5   ( CALL , leer:prueba:cb , d1:prueba )
+6   ( := , n:prueba , [5] )
+7   ( POUT , n:prueba , - )
+8   ( := , z:prueba:cc:sumar , 5$s )
+9   ( CALL , sumar:prueba:cc , d1:prueba )
+10  ( := , n:prueba , [9] )
+11  ( POUT , n:prueba , - )
+12  ( [] , d1:prueba , 2$s )
+13  ( POUT , [12] , - )
+14  ( [] , d1:prueba , 4$s )
+15  ( POUT , [14] , - )
+
+METODO leer:prueba:cb
+0   ( RET , ax:prueba:ca , - )
+1   ( RET , 0$s , - )
+
+METODO sumar:prueba:cc
+0   ( + , ax:prueba:ca , z:prueba:cc:sumar )
+1   ( := , ax:prueba:ca , [0] )
+2   ( RET , ax:prueba:ca , - )
+3   ( RET , 0$s , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/codegen/diamond_inheritance.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+0$s | constante | shortint | 0
+1$s | constante | shortint | 1
+2$s | constante | shortint | 2
+4$s | constante | shortint | 4
+5$s | constante | shortint | 5
+99$s | constante | shortint | 99
+@aux1 | auxiliar | shortint | -
+@aux2 | auxiliar | shortint | -
+@aux3 | auxiliar | shortint | -
+@aux4 | auxiliar | shortint | -
+@aux5 | auxiliar | shortint | -
+@aux6 | auxiliar | shortint | -
+@aux7 | auxiliar | shortint | -
+ax:prueba:ca | atributo | shortint | -
+bx:prueba:cb | atributo | shortint | -
+ca:prueba | clase | - | -
+    codigo: c11
+    atributos: ax:prueba:ca (shortint)
+cb:prueba | clase | - | -
+    codigo: c12
+    atributos: bx:prueba:cb (shortint)
+    padres: ca:prueba
+cc:prueba | clase | - | -
+    codigo: c13
+    atributos: cx:prueba:cc (shortint)
+    padres: ca:prueba
+cd:prueba | clase | - | -
+    codigo: c14
+    atributos: dx:prueba:cd (shortint)
+    padres: cb:prueba, cc:prueba
+cx:prueba:cc | atributo | shortint | -
+d1:prueba | objeto | cd:prueba | -
+dx:prueba:cd | atributo | shortint | -
+leer:prueba:cb | metodo | shortint | -
+    parametros: z:prueba:cb:leer (shortint)
+n:prueba | variable | shortint | -
+prueba | nombre de programa | - | -
+sumar:prueba:cc | metodo | shortint | -
+    parametros: z:prueba:cc:sumar (shortint)
+z:prueba:cb:leer | parametro | shortint | -
+z:prueba:cc:sumar | parametro | shortint | -
+Total de simbolos: 28

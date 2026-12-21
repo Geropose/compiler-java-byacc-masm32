@@ -1,0 +1,67 @@
+// Objetos y metodos (temas 24, 29 y 30). Carga un punto por posicion: 10 y 20. El metodo mover
+// le suma 5 a px y se lo resta a py, y devuelve px: 15, 15 y 15. Lo copia en un objeto de otra
+// clase con el mismo codigo: 15 y 15. Un from llena las tres posiciones de punto3, que hereda
+// de punto, y otro las imprime: 1, 2 y 3. El metodo heredado deja 6 y -1 (imprime 6, 6 y -1) y
+// como 6 es mayor sale "px quedo mayor que py". Termina con un metodo singlef: 20.000000.
+prueba
+shortint n, k;
+singlef r;
+class punto c10
+begin
+    shortint px, py;
+    shortint mover(shortint d)
+    begin
+        px := px + d;
+        py := py - d;
+        ret(px);
+    end;
+end;
+class coord c10
+begin
+    shortint cx, cy;
+end;
+class punto3 c20
+begin
+    shortint pz;
+    extends punto;
+end;
+class medida c30
+begin
+    singlef largo, ancho;
+    singlef area(singlef factor)
+    begin
+        ret(largo * ancho * factor);
+    end;
+end;
+punto p1;
+coord k1;
+punto3 q1;
+medida m1;
+begin
+    p1[0$s] := 10$s;
+    p1[1$s] := 20$s;
+    pout(p1[0$s]);
+    pout(p1[1$s]);
+    n := p1.mover(5$s);
+    pout(n);
+    pout(p1[0$s]);
+    pout(p1[1$s]);
+    k1 := p1;
+    pout(k1[0$s]);
+    pout(k1[1$s]);
+    from k := 0$s to 3$s by 1$s repeat
+        q1[k] := k + 1$s;
+    from k := 0$s to 3$s by 1$s repeat
+        pout(q1[k]);
+    n := q1.mover(4$s);
+    pout(n);
+    pout(q1[1$s]);
+    pout(q1[2$s]);
+    if (q1[1$s] > q1[2$s])
+        pout("px quedo mayor que py");
+    end_if;
+    m1[0$s] := 2.5;
+    m1[1$s] := 4.0;
+    r := m1.area(2.0);
+    pout(r);
+end

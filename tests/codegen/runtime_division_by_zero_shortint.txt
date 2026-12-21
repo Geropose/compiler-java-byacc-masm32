@@ -1,0 +1,15 @@
+// Division por cero con shortint. Primero divide 10 por 2 e imprime 5. Despues pone el divisor
+// en cero, avisa "ahora 10 / 0" y al dividir se corta con el mensaje de division por cero.
+// El ultimo pout no tiene que salir.
+prueba
+shortint a, b, c;
+begin
+    a := 10$s;
+    b := 2$s;
+    c := a / b;
+    pout(c);
+    b := 0$s;
+    pout("ahora 10 / 0");
+    c := a / b;
+    pout("NO: despues del error");
+end

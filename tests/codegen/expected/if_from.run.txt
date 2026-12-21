@@ -1,0 +1,10 @@
+impar
+par
+par
+4
+impar
+2
+impar
+par
+3
+x llego a 4

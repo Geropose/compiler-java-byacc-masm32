@@ -1,0 +1,142 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , pares:prueba , 0$s )
+1   ( := , i:prueba , 1$s )
+2   ( < , i:prueba , 4$s )
+3   ( BF , [2] , [28] )
+4   ( := , j:prueba , 2$s )
+5   ( > , j:prueba , 0$s )
+6   ( BF , [5] , [25] )
+7   ( + , i:prueba , j:prueba )
+8   ( := , s:prueba , [7] )
+9   ( / , s:prueba , 2$s )
+10  ( * , [9] , 2$s )
+11  ( == , [10] , s:prueba )
+12  ( BF , [11] , [17] )
+13  ( POUT , "par" , - )
+14  ( + , pares:prueba , 1$s )
+15  ( := , pares:prueba , [14] )
+16  ( BI , [18] , - )
+17  ( POUT , "impar" , - )
+18  ( == , i:prueba , 2$s )
+19  ( BF , [18] , [22] )
+20  ( * , i:prueba , j:prueba )
+21  ( POUT , [20] , - )
+22  ( - , j:prueba , 1$s )
+23  ( := , j:prueba , [22] )
+24  ( BI , [5] , - )
+25  ( + , i:prueba , 1$s )
+26  ( := , i:prueba , [25] )
+27  ( BI , [2] , - )
+28  ( POUT , pares:prueba , - )
+29  ( := , x:prueba , 0.5 )
+30  ( := , i:prueba , 3$s )
+31  ( > , i:prueba , 0$s )
+32  ( BF , [31] , [38] )
+33  ( * , x:prueba , 2.0 )
+34  ( := , x:prueba , [33] )
+35  ( - , i:prueba , 1$s )
+36  ( := , i:prueba , [35] )
+37  ( BI , [31] , - )
+38  ( > , x:prueba , 3.0 )
+39  ( BF , [38] , [46] )
+40  ( == , x:prueba , 4.0 )
+41  ( BF , [40] , [44] )
+42  ( POUT , "x llego a 4" , - )
+43  ( BI , [45] , - )
+44  ( POUT , "NO: x no es 4" , - )
+45  ( BI , [47] , - )
+46  ( POUT , "NO: x no paso de 3" , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( := , pares:prueba , 0$s )
+1   ( := , i:prueba , 1$s )
+2   ( < , i:prueba , 4$s )
+3   ( BF , [2] , [28] )
+4   ( := , j:prueba , 2$s )
+5   ( > , j:prueba , 0$s )
+6   ( BF , [5] , [25] )
+7   ( + , i:prueba , j:prueba )
+8   ( := , s:prueba , [7] )
+9   ( / , s:prueba , 2$s )
+10  ( * , [9] , 2$s )
+11  ( == , [10] , s:prueba )
+12  ( BF , [11] , [17] )
+13  ( POUT , "par" , - )
+14  ( + , pares:prueba , 1$s )
+15  ( := , pares:prueba , [14] )
+16  ( BI , [18] , - )
+17  ( POUT , "impar" , - )
+18  ( == , i:prueba , 2$s )
+19  ( BF , [18] , [22] )
+20  ( * , i:prueba , j:prueba )
+21  ( POUT , [20] , - )
+22  ( - , j:prueba , 1$s )
+23  ( := , j:prueba , [22] )
+24  ( BI , [5] , - )
+25  ( + , i:prueba , 1$s )
+26  ( := , i:prueba , [25] )
+27  ( BI , [2] , - )
+28  ( POUT , pares:prueba , - )
+29  ( := , x:prueba , 0.5 )
+30  ( := , i:prueba , 3$s )
+31  ( > , i:prueba , 0$s )
+32  ( BF , [31] , [38] )
+33  ( * , x:prueba , 2.0 )
+34  ( := , x:prueba , [33] )
+35  ( - , i:prueba , 1$s )
+36  ( := , i:prueba , [35] )
+37  ( BI , [31] , - )
+38  ( > , x:prueba , 3.0 )
+39  ( BF , [38] , [46] )
+40  ( == , x:prueba , 4.0 )
+41  ( BF , [40] , [44] )
+42  ( POUT , "x llego a 4" , - )
+43  ( BI , [45] , - )
+44  ( POUT , "NO: x no es 4" , - )
+45  ( BI , [47] , - )
+46  ( POUT , "NO: x no paso de 3" , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/codegen/if_from.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"NO: x no es 4" | cadena | cadena | -
+"NO: x no paso de 3" | cadena | cadena | -
+"impar" | cadena | cadena | -
+"par" | cadena | cadena | -
+"x llego a 4" | cadena | cadena | -
+0$s | constante | shortint | 0
+0.5 | constante | singlef | 0.5
+1$s | constante | shortint | 1
+2$s | constante | shortint | 2
+2.0 | constante | singlef | 2.0
+3$s | constante | shortint | 3
+3.0 | constante | singlef | 3.0
+4$s | constante | shortint | 4
+4.0 | constante | singlef | 4.0
+@aux1 | auxiliar | shortint | -
+@aux2 | auxiliar | shortint | -
+@aux3 | auxiliar | shortint | -
+@aux4 | auxiliar | shortint | -
+@aux5 | auxiliar | shortint | -
+@aux6 | auxiliar | shortint | -
+@aux7 | auxiliar | shortint | -
+@aux8 | auxiliar | singlef | -
+@aux9 | auxiliar | shortint | -
+i:prueba | variable | shortint | -
+j:prueba | variable | shortint | -
+pares:prueba | variable | shortint | -
+prueba | nombre de programa | - | -
+s:prueba | variable | shortint | -
+x:prueba | variable | singlef | -
+Total de simbolos: 29

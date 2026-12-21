@@ -1,0 +1,32 @@
+// Comptime (tema 22) y asignaciones dentro de expresiones (tema 17). lim termina valiendo 15 y
+// se imprime a traves de a; con tosf y factor da 22.500000. Despues b toma 6 adentro de la
+// expresion y a 18, y en la condicion del if c queda en 12: salen 18, 6, "c quedo en 12" y 12.
+// Con singlef r pasa a 7.500000 y s a 8.000000. Al final lim vale 30 y a sale 32.
+prueba
+comptime shortint lim, paso;
+comptime singlef factor;
+shortint a, b, c;
+singlef r, s;
+begin
+    lim := 10$s;
+    lim := lim + 5$s;
+    paso := 2$s;
+    a := lim;
+    pout(a);
+    factor := 1.5;
+    r := tosf(lim) * factor;
+    pout(r);
+    c := 4$s;
+    a := b = (c + paso) * 3$s;
+    pout(a);
+    pout(b);
+    if (c = (a - b) > 10$s)
+        pout("c quedo en 12");
+    end_if;
+    pout(c);
+    s := r = (r / 3.0) + 0.5;
+    pout(r);
+    pout(s);
+    a := lim = (lim * 2$s) + paso;
+    pout(a);
+end

@@ -1,0 +1,238 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL prueba
+0   ( [] , p1:prueba , 0$s )
+1   ( := , [0] , 10$s )
+2   ( [] , p1:prueba , 1$s )
+3   ( := , [2] , 20$s )
+4   ( [] , p1:prueba , 0$s )
+5   ( POUT , [4] , - )
+6   ( [] , p1:prueba , 1$s )
+7   ( POUT , [6] , - )
+8   ( := , d:prueba:punto:mover , 5$s )
+9   ( CALL , mover:prueba:punto , p1:prueba )
+10  ( := , n:prueba , [9] )
+11  ( POUT , n:prueba , - )
+12  ( [] , p1:prueba , 0$s )
+13  ( POUT , [12] , - )
+14  ( [] , p1:prueba , 1$s )
+15  ( POUT , [14] , - )
+16  ( := , k1:prueba , p1:prueba )
+17  ( [] , k1:prueba , 0$s )
+18  ( POUT , [17] , - )
+19  ( [] , k1:prueba , 1$s )
+20  ( POUT , [19] , - )
+21  ( := , k:prueba , 0$s )
+22  ( < , k:prueba , 3$s )
+23  ( BF , [22] , [30] )
+24  ( [] , q1:prueba , k:prueba )
+25  ( + , k:prueba , 1$s )
+26  ( := , [24] , [25] )
+27  ( + , k:prueba , 1$s )
+28  ( := , k:prueba , [27] )
+29  ( BI , [22] , - )
+30  ( := , k:prueba , 0$s )
+31  ( < , k:prueba , 3$s )
+32  ( BF , [31] , [38] )
+33  ( [] , q1:prueba , k:prueba )
+34  ( POUT , [33] , - )
+35  ( + , k:prueba , 1$s )
+36  ( := , k:prueba , [35] )
+37  ( BI , [31] , - )
+38  ( := , d:prueba:punto:mover , 4$s )
+39  ( CALL , mover:prueba:punto , q1:prueba )
+40  ( := , n:prueba , [39] )
+41  ( POUT , n:prueba , - )
+42  ( [] , q1:prueba , 1$s )
+43  ( POUT , [42] , - )
+44  ( [] , q1:prueba , 2$s )
+45  ( POUT , [44] , - )
+46  ( [] , q1:prueba , 1$s )
+47  ( [] , q1:prueba , 2$s )
+48  ( > , [46] , [47] )
+49  ( BF , [48] , [51] )
+50  ( POUT , "px quedo mayor que py" , - )
+51  ( [] , m1:prueba , 0$s )
+52  ( := , [51] , 2.5 )
+53  ( [] , m1:prueba , 1$s )
+54  ( := , [53] , 4.0 )
+55  ( := , factor:prueba:medida:area , 2.0 )
+56  ( CALL , area:prueba:medida , m1:prueba )
+57  ( := , r:prueba , [56] )
+58  ( POUT , r:prueba , - )
+
+METODO mover:prueba:punto
+0   ( + , px:prueba:punto , d:prueba:punto:mover )
+1   ( := , px:prueba:punto , [0] )
+2   ( - , py:prueba:punto , d:prueba:punto:mover )
+3   ( := , py:prueba:punto , [2] )
+4   ( RET , px:prueba:punto , - )
+5   ( RET , 0$s , - )
+
+METODO area:prueba:medida
+0   ( * , largo:prueba:medida , ancho:prueba:medida )
+1   ( * , [0] , factor:prueba:medida:area )
+2   ( RET , [1] , - )
+3   ( RET , 0.0 , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL prueba
+0   ( [] , p1:prueba , 0$s )
+1   ( := , [0] , 10$s )
+2   ( [] , p1:prueba , 1$s )
+3   ( := , [2] , 20$s )
+4   ( [] , p1:prueba , 0$s )
+5   ( POUT , [4] , - )
+6   ( [] , p1:prueba , 1$s )
+7   ( POUT , [6] , - )
+8   ( := , d:prueba:punto:mover , 5$s )
+9   ( CALL , mover:prueba:punto , p1:prueba )
+10  ( := , n:prueba , [9] )
+11  ( POUT , n:prueba , - )
+12  ( [] , p1:prueba , 0$s )
+13  ( POUT , [12] , - )
+14  ( [] , p1:prueba , 1$s )
+15  ( POUT , [14] , - )
+16  ( := , k1:prueba , p1:prueba )
+17  ( [] , k1:prueba , 0$s )
+18  ( POUT , [17] , - )
+19  ( [] , k1:prueba , 1$s )
+20  ( POUT , [19] , - )
+21  ( := , k:prueba , 0$s )
+22  ( < , k:prueba , 3$s )
+23  ( BF , [22] , [30] )
+24  ( [] , q1:prueba , k:prueba )
+25  ( + , k:prueba , 1$s )
+26  ( := , [24] , [25] )
+27  ( + , k:prueba , 1$s )
+28  ( := , k:prueba , [27] )
+29  ( BI , [22] , - )
+30  ( := , k:prueba , 0$s )
+31  ( < , k:prueba , 3$s )
+32  ( BF , [31] , [38] )
+33  ( [] , q1:prueba , k:prueba )
+34  ( POUT , [33] , - )
+35  ( + , k:prueba , 1$s )
+36  ( := , k:prueba , [35] )
+37  ( BI , [31] , - )
+38  ( := , d:prueba:punto:mover , 4$s )
+39  ( CALL , mover:prueba:punto , q1:prueba )
+40  ( := , n:prueba , [39] )
+41  ( POUT , n:prueba , - )
+42  ( [] , q1:prueba , 1$s )
+43  ( POUT , [42] , - )
+44  ( [] , q1:prueba , 2$s )
+45  ( POUT , [44] , - )
+46  ( [] , q1:prueba , 1$s )
+47  ( [] , q1:prueba , 2$s )
+48  ( > , [46] , [47] )
+49  ( BF , [48] , [51] )
+50  ( POUT , "px quedo mayor que py" , - )
+51  ( [] , m1:prueba , 0$s )
+52  ( := , [51] , 2.5 )
+53  ( [] , m1:prueba , 1$s )
+54  ( := , [53] , 4.0 )
+55  ( := , factor:prueba:medida:area , 2.0 )
+56  ( CALL , area:prueba:medida , m1:prueba )
+57  ( := , r:prueba , [56] )
+58  ( POUT , r:prueba , - )
+
+METODO mover:prueba:punto
+0   ( + , px:prueba:punto , d:prueba:punto:mover )
+1   ( := , px:prueba:punto , [0] )
+2   ( - , py:prueba:punto , d:prueba:punto:mover )
+3   ( := , py:prueba:punto , [2] )
+4   ( RET , px:prueba:punto , - )
+5   ( RET , 0$s , - )
+
+METODO area:prueba:medida
+0   ( * , largo:prueba:medida , ancho:prueba:medida )
+1   ( * , [0] , factor:prueba:medida:area )
+2   ( RET , [1] , - )
+3   ( RET , 0.0 , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/codegen/objects.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"px quedo mayor que py" | cadena | cadena | -
+0$s | constante | shortint | 0
+0.0 | constante | singlef | 0.0
+1$s | constante | shortint | 1
+10$s | constante | shortint | 10
+2$s | constante | shortint | 2
+2.0 | constante | singlef | 2.0
+2.5 | constante | singlef | 2.5
+20$s | constante | shortint | 20
+3$s | constante | shortint | 3
+4$s | constante | shortint | 4
+4.0 | constante | singlef | 4.0
+5$s | constante | shortint | 5
+@aux1 | auxiliar | shortint | -
+@aux10 | auxiliar | shortint | -
+@aux11 | auxiliar | shortint | -
+@aux12 | auxiliar | shortint | -
+@aux13 | auxiliar | shortint | -
+@aux14 | auxiliar | shortint | -
+@aux15 | auxiliar | shortint | -
+@aux16 | auxiliar | shortint | -
+@aux17 | auxiliar | shortint | -
+@aux18 | auxiliar | shortint | -
+@aux19 | auxiliar | shortint | -
+@aux2 | auxiliar | shortint | -
+@aux20 | auxiliar | singlef | -
+@aux21 | auxiliar | singlef | -
+@aux22 | auxiliar | singlef | -
+@aux23 | auxiliar | shortint | -
+@aux24 | auxiliar | shortint | -
+@aux25 | auxiliar | singlef | -
+@aux26 | auxiliar | singlef | -
+@aux3 | auxiliar | shortint | -
+@aux4 | auxiliar | shortint | -
+@aux5 | auxiliar | shortint | -
+@aux6 | auxiliar | shortint | -
+@aux7 | auxiliar | shortint | -
+@aux8 | auxiliar | shortint | -
+@aux9 | auxiliar | shortint | -
+ancho:prueba:medida | atributo | singlef | -
+area:prueba:medida | metodo | singlef | -
+    parametros: factor:prueba:medida:area (singlef)
+coord:prueba | clase | - | -
+    codigo: c10
+    atributos: cx:prueba:coord (shortint), cy:prueba:coord (shortint)
+cx:prueba:coord | atributo | shortint | -
+cy:prueba:coord | atributo | shortint | -
+d:prueba:punto:mover | parametro | shortint | -
+factor:prueba:medida:area | parametro | singlef | -
+k1:prueba | objeto | coord:prueba | -
+k:prueba | variable | shortint | -
+largo:prueba:medida | atributo | singlef | -
+m1:prueba | objeto | medida:prueba | -
+medida:prueba | clase | - | -
+    codigo: c30
+    atributos: largo:prueba:medida (singlef), ancho:prueba:medida (singlef)
+mover:prueba:punto | metodo | shortint | -
+    parametros: d:prueba:punto:mover (shortint)
+n:prueba | variable | shortint | -
+p1:prueba | objeto | punto:prueba | -
+prueba | nombre de programa | - | -
+punto3:prueba | clase | - | -
+    codigo: c20
+    atributos: pz:prueba:punto3 (shortint)
+    padres: punto:prueba
+punto:prueba | clase | - | -
+    codigo: c10
+    atributos: px:prueba:punto (shortint), py:prueba:punto (shortint)
+px:prueba:punto | atributo | shortint | -
+py:prueba:punto | atributo | shortint | -
+pz:prueba:punto3 | atributo | shortint | -
+q1:prueba | objeto | punto3:prueba | -
+r:prueba | variable | singlef | -
+Total de simbolos: 62
