@@ -1,0 +1,88 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL pruebaclases
+0   ( [] , c1:pruebaclases , 0$s )
+1   ( := , [0] , 10$s )
+2   ( := , paso:pruebaclases:contador:incrementar , 5$s )
+3   ( CALL , incrementar:pruebaclases:contador , c1:pruebaclases )
+4   ( := , nuevo:pruebaclases , [3] )
+5   ( := , factor:pruebaclases:contador:obtenerescala , 1.5 )
+6   ( CALL , obtenerescala:pruebaclases:contador , c1:pruebaclases )
+7   ( := , factorizado:pruebaclases , [6] )
+8   ( POUT , "metodo ejecutado con exito" , - )
+9   ( POUT , nuevo:pruebaclases , - )
+
+METODO incrementar:pruebaclases:contador
+0   ( + , valor:pruebaclases:contador , paso:pruebaclases:contador:incrementar )
+1   ( := , valor:pruebaclases:contador , [0] )
+2   ( RET , valor:pruebaclases:contador , - )
+3   ( RET , 0$s , - )
+
+METODO obtenerescala:pruebaclases:contador
+0   ( * , escala:pruebaclases:contador , factor:pruebaclases:contador:obtenerescala )
+1   ( RET , [0] , - )
+2   ( RET , 0.0 , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL pruebaclases
+0   ( [] , c1:pruebaclases , 0$s )
+1   ( := , [0] , 10$s )
+2   ( := , paso:pruebaclases:contador:incrementar , 5$s )
+3   ( CALL , incrementar:pruebaclases:contador , c1:pruebaclases )
+4   ( := , nuevo:pruebaclases , [3] )
+5   ( := , factor:pruebaclases:contador:obtenerescala , 1.5 )
+6   ( CALL , obtenerescala:pruebaclases:contador , c1:pruebaclases )
+7   ( := , factorizado:pruebaclases , [6] )
+8   ( POUT , "metodo ejecutado con exito" , - )
+9   ( POUT , nuevo:pruebaclases , - )
+
+METODO incrementar:pruebaclases:contador
+0   ( + , valor:pruebaclases:contador , paso:pruebaclases:contador:incrementar )
+1   ( := , valor:pruebaclases:contador , [0] )
+2   ( RET , valor:pruebaclases:contador , - )
+3   ( RET , 0$s , - )
+
+METODO obtenerescala:pruebaclases:contador
+0   ( * , escala:pruebaclases:contador , factor:pruebaclases:contador:obtenerescala )
+1   ( RET , [0] , - )
+2   ( RET , 0.0 , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/parser/classes_objects.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"metodo ejecutado con exito" | cadena | cadena | -
+0$s | constante | shortint | 0
+0.0 | constante | singlef | 0.0
+1.5 | constante | singlef | 1.5
+10$s | constante | shortint | 10
+5$s | constante | shortint | 5
+@aux1 | auxiliar | shortint | -
+@aux2 | auxiliar | shortint | -
+@aux3 | auxiliar | singlef | -
+@aux4 | auxiliar | shortint | -
+@aux5 | auxiliar | singlef | -
+c1:pruebaclases | objeto | contador:pruebaclases | -
+c2:pruebaclases | objeto | contador:pruebaclases | -
+contador:pruebaclases | clase | - | -
+    codigo: c10
+    atributos: valor:pruebaclases:contador (shortint), escala:pruebaclases:contador (singlef)
+escala:pruebaclases:contador | atributo | singlef | -
+factor:pruebaclases:contador:obtenerescala | parametro | singlef | -
+factorizado:pruebaclases | variable | singlef | -
+incrementar:pruebaclases:contador | metodo | shortint | -
+    parametros: paso:pruebaclases:contador:incrementar (shortint)
+nuevo:pruebaclases | variable | shortint | -
+obtenerescala:pruebaclases:contador | metodo | singlef | -
+    parametros: factor:pruebaclases:contador:obtenerescala (singlef)
+paso:pruebaclases:contador:incrementar | parametro | shortint | -
+pruebaclases | nombre de programa | - | -
+valor:pruebaclases:contador | atributo | shortint | -
+Total de simbolos: 23

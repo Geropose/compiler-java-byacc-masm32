@@ -1,0 +1,17 @@
+//tema 22: variables comptime
+pruebacomptime
+comptime shortint limite, base;
+comptime singlef pi, epsilon;
+shortint actual, res;
+begin
+    limite := 100$s;
+    base := 10$s;
+    actual := 25$s;
+    if (actual <= limite)
+    begin
+        res := actual + base;
+        pout("dentro del limite comptime");
+    end
+    end_if;
+    pout(res);
+end

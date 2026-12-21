@@ -1,0 +1,26 @@
+//tema 24: clases con codigo, atributos, metodos y declaracion de objetos
+pruebaclases
+class contador c10
+begin
+    shortint valor;
+    singlef escala;
+    shortint incrementar(shortint paso)
+    begin
+        valor := valor + paso;
+        ret(valor);
+    end;
+    singlef obtenerescala(singlef factor)
+    begin
+        ret(escala * factor);
+    end;
+end;
+contador c1, c2;
+shortint nuevo;
+singlef factorizado;
+begin
+    c1[0$s] := 10$s;
+    nuevo := c1.incrementar(5$s);
+    factorizado := c1.obtenerescala(1.5);
+    pout("metodo ejecutado con exito");
+    pout(nuevo);
+end

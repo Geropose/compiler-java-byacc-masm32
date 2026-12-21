@@ -1,0 +1,102 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL pruebatema17
+0   ( := , b:pruebatema17 , 2$s )
+1   ( := , a:pruebatema17 , b:pruebatema17 )
+2   ( + , c:pruebatema17 , d:pruebatema17 )
+3   ( := , b:pruebatema17 , [2] )
+4   ( / , c:pruebatema17 , 3$s )
+5   ( := , e:pruebatema17 , [4] )
+6   ( * , b:pruebatema17 , e:pruebatema17 )
+7   ( := , a:pruebatema17 , [6] )
+8   ( + , 2$s , d:pruebatema17 )
+9   ( := , b:pruebatema17 , [8] )
+10  ( := , a:pruebatema17 , b:pruebatema17 )
+11  ( := , a:pruebatema17 , 3$s )
+12  ( == , a:pruebatema17 , 3$s )
+13  ( BF , [12] , [15] )
+14  ( := , x:pruebatema17 , 1$s )
+15  ( := , a:pruebatema17 , b:pruebatema17 )
+16  ( != , a:pruebatema17 , 3$s )
+17  ( BF , [16] , [19] )
+18  ( := , x:pruebatema17 , 1$s )
+19  ( + , b:pruebatema17 , c:pruebatema17 )
+20  ( := , a:pruebatema17 , [19] )
+21  ( := , x:pruebatema17 , 1$s )
+22  ( := , c:pruebatema17 , 4$s )
+23  ( + , b:pruebatema17 , c:pruebatema17 )
+24  ( := , a:pruebatema17 , [23] )
+25  ( POUT , "tema 17 completado" , - )
+
+FUNCION f:pruebatema17
+0   ( * , p:pruebatema17:f , 2.0 )
+1   ( RET , [0] , - )
+2   ( RET , 0.0 , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL pruebatema17
+0   ( := , b:pruebatema17 , 2$s )
+1   ( := , a:pruebatema17 , b:pruebatema17 )
+2   ( + , c:pruebatema17 , d:pruebatema17 )
+3   ( := , b:pruebatema17 , [2] )
+4   ( / , c:pruebatema17 , 3$s )
+5   ( := , e:pruebatema17 , [4] )
+6   ( * , b:pruebatema17 , e:pruebatema17 )
+7   ( := , a:pruebatema17 , [6] )
+8   ( + , 2$s , d:pruebatema17 )
+9   ( := , b:pruebatema17 , [8] )
+10  ( := , a:pruebatema17 , b:pruebatema17 )
+11  ( := , a:pruebatema17 , 3$s )
+12  ( == , a:pruebatema17 , 3$s )
+13  ( BF , [12] , [15] )
+14  ( := , x:pruebatema17 , 1$s )
+15  ( := , a:pruebatema17 , b:pruebatema17 )
+16  ( != , a:pruebatema17 , 3$s )
+17  ( BF , [16] , [19] )
+18  ( := , x:pruebatema17 , 1$s )
+19  ( + , b:pruebatema17 , c:pruebatema17 )
+20  ( := , a:pruebatema17 , [19] )
+21  ( := , x:pruebatema17 , 1$s )
+22  ( := , c:pruebatema17 , 4$s )
+23  ( + , b:pruebatema17 , c:pruebatema17 )
+24  ( := , a:pruebatema17 , [23] )
+25  ( POUT , "tema 17 completado" , - )
+
+FUNCION f:pruebatema17
+0   ( * , p:pruebatema17:f , 2.0 )
+1   ( RET , [0] , - )
+2   ( RET , 0.0 , - )
+
+ERRORES
+Linea 11: ERROR SEMANTICO - no se puede asignar un singlef a un shortint.
+Linea 20: ERROR SEMANTICO - no se puede comparar un shortint con un singlef sin tosf.
+
+WARNINGS
+(ninguno)
+
+No se genera codigo Assembler por errores de compilacion.
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"tema 17 completado" | cadena | cadena | -
+0.0 | constante | singlef | 0.0
+1$s | constante | shortint | 1
+2$s | constante | shortint | 2
+2.0 | constante | singlef | 2.0
+3$s | constante | shortint | 3
+3.0 | constante | singlef | 3.0
+3.1 | constante | singlef | 3.1
+4$s | constante | shortint | 4
+a:pruebatema17 | variable | shortint | -
+b:pruebatema17 | variable | shortint | -
+c:pruebatema17 | variable | shortint | -
+d:pruebatema17 | variable | shortint | -
+e:pruebatema17 | variable | shortint | -
+f1:pruebatema17 | variable | singlef | -
+f:pruebatema17 | funcion | singlef | -
+    parametros: p:pruebatema17:f (singlef)
+p:pruebatema17:f | parametro | singlef | -
+pruebatema17 | nombre de programa | - | -
+x:pruebatema17 | variable | shortint | -
+Total de simbolos: 19

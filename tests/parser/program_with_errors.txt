@@ -1,0 +1,32 @@
+//archivo con errores sintacticos para probar la recuperacion
+programa_errores
+shortint a, b, c;
+//falta punto y coma
+shortint x
+//auto function sin ret
+auto function f(shortint p)
+begin
+    pout(p);
+end;
+begin
+    //falta punto y coma
+    a := 10$s
+    b := 20$s;
+    //falta parentesis en el if
+    if (a > 5$s
+        pout("error");
+    end_if;
+    //if sin end_if
+    if (b == 20$s)
+        c := 30$s;
+    //se uso := en vez de =
+    a := b := (5$s);
+    //anidamiento de asignaciones
+    a := b = (c = (1$s));
+    //from incompleto
+    from i := 1$s to repeat
+        a := a + 1$s;
+    //sentencia valida para verificar que sigue
+    pout("recupero");
+    ret(0$s);
+end

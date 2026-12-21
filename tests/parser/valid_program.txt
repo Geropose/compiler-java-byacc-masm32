@@ -1,0 +1,53 @@
+//programa que prueba las estructuras del lenguaje
+programa_valido
+shortint a, b, res;
+singlef x;
+comptime shortint k;
+class cb c20
+begin
+    shortint y;
+end;
+class ca c10
+begin
+    shortint n;
+    shortint m(shortint p)
+    begin
+        ret(p);
+    end;
+    extends cb;
+end;
+ca a1;
+singlef function f(shortint cant, singlef acum)
+begin
+    ret(acum / tosf(cant));
+end
+auto function g(shortint v)
+begin
+    if (v > 0$s)
+        ret(v);
+    else
+        ret(0$s);
+    end_if;
+end;
+begin
+    a := 10$s;
+    b := -5$s;
+    res := -128$s;
+    k := 50$s;
+    a1[0$s] := 1$s;
+    res := a1.m(a);
+    a := b = (2$s + a);
+    x := f(2$s, tosf(a + b));
+    if (a > b)
+    begin
+        res := a1[0$s];
+        pout("mayor");
+    end
+    else
+        pout("menor");
+    end_if;
+    from a := 1$s to 5$s by 1$s repeat
+        res := res + a;
+    pout(res);
+    ret(0$s);
+end

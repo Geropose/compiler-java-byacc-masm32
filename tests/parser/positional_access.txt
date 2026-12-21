@@ -1,0 +1,21 @@
+//tema 29: Acceso a atributo de objetos con corchetes
+
+pruebaaccesoposicional
+class registro c15
+begin
+    shortint dato1, dato2, dato3;
+end;
+registro r1, r2;
+shortint idx, total;
+begin
+    idx := 1$s;
+    r1[0$s] := 10$s;
+    r1[1$s] := 20$s;
+    r2[0$s] := 30$s;
+    r1[idx] := r2[0$s] + 5$s;
+    total := r1[0$s] + r1[1$s] + r2[0$s];
+    if (r1[0$s] < r2[0$s])
+        pout("atributo r1 menor");
+    end_if;
+    pout(total);
+end

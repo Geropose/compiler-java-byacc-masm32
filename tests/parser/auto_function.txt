@@ -1,0 +1,21 @@
+//tema 21: Funciones auto con ret
+pruebaautofunc
+shortint res1, res2;
+auto function evaluar(shortint n)
+begin
+    if (n > 0$s)
+        ret(n * 2$s);
+    else
+        ret(0$s);
+    end_if;
+end;
+auto function duplicar(shortint valor)
+begin
+    ret(valor + valor);
+end;
+begin
+    res1 := evaluar(5$s);
+    res2 := duplicar(res1);
+    pout("resultados auto function");
+    pout(res2);
+end

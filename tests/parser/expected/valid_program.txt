@@ -1,0 +1,171 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL programa_valido
+0   ( := , a:programa_valido , 10$s )
+1   ( := , b:programa_valido , -5$s )
+2   ( := , res:programa_valido , -128$s )
+3   ( [] , a1:programa_valido , 0$s )
+4   ( := , [3] , 1$s )
+5   ( := , p:programa_valido:ca:m , a:programa_valido )
+6   ( CALL , m:programa_valido:ca , a1:programa_valido )
+7   ( := , res:programa_valido , [6] )
+8   ( + , 2$s , a:programa_valido )
+9   ( := , b:programa_valido , [8] )
+10  ( := , a:programa_valido , b:programa_valido )
+11  ( + , a:programa_valido , b:programa_valido )
+12  ( TOSF , [11] , - )
+13  ( := , cant:programa_valido:f , 2$s )
+14  ( := , acum:programa_valido:f , [12] )
+15  ( CALL , f:programa_valido , - )
+16  ( := , x:programa_valido , [15] )
+17  ( > , a:programa_valido , b:programa_valido )
+18  ( BF , [17] , [23] )
+19  ( [] , a1:programa_valido , 0$s )
+20  ( := , res:programa_valido , [19] )
+21  ( POUT , "mayor" , - )
+22  ( BI , [24] , - )
+23  ( POUT , "menor" , - )
+24  ( := , a:programa_valido , 1$s )
+25  ( < , a:programa_valido , 5$s )
+26  ( BF , [25] , [32] )
+27  ( + , res:programa_valido , a:programa_valido )
+28  ( := , res:programa_valido , [27] )
+29  ( + , a:programa_valido , 1$s )
+30  ( := , a:programa_valido , [29] )
+31  ( BI , [25] , - )
+32  ( POUT , res:programa_valido , - )
+33  ( RET , 0$s , - )
+
+METODO m:programa_valido:ca
+0   ( RET , p:programa_valido:ca:m , - )
+1   ( RET , 0$s , - )
+
+FUNCION f:programa_valido
+0   ( TOSF , cant:programa_valido:f , - )
+1   ( / , acum:programa_valido:f , [0] )
+2   ( RET , [1] , - )
+3   ( RET , 0.0 , - )
+
+FUNCION AUTO g:programa_valido
+0   ( > , v:programa_valido:g , 0$s )
+1   ( BF , [0] , [4] )
+2   ( RET , v:programa_valido:g , - )
+3   ( BI , [5] , - )
+4   ( RET , 0$s , - )
+5   ( RET , 0$s , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL programa_valido
+0   ( := , a:programa_valido , 10$s )
+1   ( := , b:programa_valido , -5$s )
+2   ( := , res:programa_valido , -128$s )
+3   ( [] , a1:programa_valido , 0$s )
+4   ( := , [3] , 1$s )
+5   ( := , p:programa_valido:ca:m , a:programa_valido )
+6   ( CALL , m:programa_valido:ca , a1:programa_valido )
+7   ( := , res:programa_valido , [6] )
+8   ( + , 2$s , a:programa_valido )
+9   ( := , b:programa_valido , [8] )
+10  ( := , a:programa_valido , b:programa_valido )
+11  ( + , a:programa_valido , b:programa_valido )
+12  ( TOSF , [11] , - )
+13  ( := , cant:programa_valido:f , 2$s )
+14  ( := , acum:programa_valido:f , [12] )
+15  ( CALL , f:programa_valido , - )
+16  ( := , x:programa_valido , [15] )
+17  ( > , a:programa_valido , b:programa_valido )
+18  ( BF , [17] , [23] )
+19  ( [] , a1:programa_valido , 0$s )
+20  ( := , res:programa_valido , [19] )
+21  ( POUT , "mayor" , - )
+22  ( BI , [24] , - )
+23  ( POUT , "menor" , - )
+24  ( := , a:programa_valido , 1$s )
+25  ( < , a:programa_valido , 5$s )
+26  ( BF , [25] , [32] )
+27  ( + , res:programa_valido , a:programa_valido )
+28  ( := , res:programa_valido , [27] )
+29  ( + , a:programa_valido , 1$s )
+30  ( := , a:programa_valido , [29] )
+31  ( BI , [25] , - )
+32  ( POUT , res:programa_valido , - )
+33  ( RET , 0$s , - )
+
+METODO m:programa_valido:ca
+0   ( RET , p:programa_valido:ca:m , - )
+1   ( RET , 0$s , - )
+
+FUNCION f:programa_valido
+0   ( TOSF , cant:programa_valido:f , - )
+1   ( / , acum:programa_valido:f , [0] )
+2   ( RET , [1] , - )
+3   ( RET , 0.0 , - )
+
+FUNCION AUTO g:programa_valido
+0   ( > , v:programa_valido:g , 0$s )
+1   ( BF , [0] , [4] )
+2   ( RET , v:programa_valido:g , - )
+3   ( BI , [5] , - )
+4   ( RET , 0$s , - )
+5   ( RET , 0$s , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/parser/valid_program.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"mayor" | cadena | cadena | -
+"menor" | cadena | cadena | -
+-128$s | constante | shortint | -128
+-5$s | constante | shortint | -5
+0$s | constante | shortint | 0
+0.0 | constante | singlef | 0.0
+1$s | constante | shortint | 1
+10$s | constante | shortint | 10
+2$s | constante | shortint | 2
+5$s | constante | shortint | 5
+50$s | constante | shortint | 50
+@aux1 | auxiliar | shortint | -
+@aux10 | auxiliar | singlef | -
+@aux11 | auxiliar | singlef | -
+@aux2 | auxiliar | shortint | -
+@aux3 | auxiliar | shortint | -
+@aux4 | auxiliar | shortint | -
+@aux5 | auxiliar | singlef | -
+@aux6 | auxiliar | singlef | -
+@aux7 | auxiliar | shortint | -
+@aux8 | auxiliar | shortint | -
+@aux9 | auxiliar | shortint | -
+a1:programa_valido | objeto | ca:programa_valido | -
+a:programa_valido | variable | shortint | -
+acum:programa_valido:f | parametro | singlef | -
+b:programa_valido | variable | shortint | -
+ca:programa_valido | clase | - | -
+    codigo: c10
+    atributos: n:programa_valido:ca (shortint)
+    padres: cb:programa_valido
+cant:programa_valido:f | parametro | shortint | -
+cb:programa_valido | clase | - | -
+    codigo: c20
+    atributos: y:programa_valido:cb (shortint)
+f:programa_valido | funcion | singlef | -
+    parametros: cant:programa_valido:f (shortint), acum:programa_valido:f (singlef)
+g:programa_valido | funcion auto | shortint | -
+    parametros: v:programa_valido:g (shortint)
+k:programa_valido | variable comptime | shortint | 50
+m:programa_valido:ca | metodo | shortint | -
+    parametros: p:programa_valido:ca:m (shortint)
+n:programa_valido:ca | atributo | shortint | -
+p:programa_valido:ca:m | parametro | shortint | -
+programa_valido | nombre de programa | - | -
+res:programa_valido | variable | shortint | -
+v:programa_valido:g | parametro | shortint | -
+x:programa_valido | variable | singlef | -
+y:programa_valido:cb | atributo | shortint | -
+Total de simbolos: 40

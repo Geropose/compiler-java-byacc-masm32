@@ -1,0 +1,2 @@
+atributo r1 menor
+75

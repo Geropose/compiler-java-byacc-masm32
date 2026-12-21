@@ -1,0 +1,28 @@
+//tema 30: Herencia con extends
+pruebaherenciamultiple
+class visualizable c01
+begin
+    shortint modo;
+end;
+class serializable c02
+begin
+    shortint version;
+end;
+class componente c03
+begin
+    shortint id;
+    shortint operar(shortint comando)
+    begin
+        id := comando;
+        ret(id);
+    end;
+    extends visualizable, serializable;
+end;
+componente comp1;
+shortint estado;
+begin
+    comp1[0$s] := 1$s;
+    estado := comp1.operar(10$s);
+    pout("herencia multiple reconocida");
+    pout(estado);
+end

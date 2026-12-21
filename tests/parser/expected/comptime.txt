@@ -1,0 +1,45 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL pruebacomptime
+0   ( := , actual:pruebacomptime , 25$s )
+1   ( <= , actual:pruebacomptime , 100$s )
+2   ( BF , [1] , [6] )
+3   ( + , actual:pruebacomptime , 10$s )
+4   ( := , res:pruebacomptime , [3] )
+5   ( POUT , "dentro del limite comptime" , - )
+6   ( POUT , res:pruebacomptime , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL pruebacomptime
+0   ( := , actual:pruebacomptime , 25$s )
+1   ( <= , actual:pruebacomptime , 100$s )
+2   ( BF , [1] , [6] )
+3   ( + , actual:pruebacomptime , 10$s )
+4   ( := , res:pruebacomptime , [3] )
+5   ( POUT , "dentro del limite comptime" , - )
+6   ( POUT , res:pruebacomptime , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/parser/comptime.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"dentro del limite comptime" | cadena | cadena | -
+10$s | constante | shortint | 10
+100$s | constante | shortint | 100
+25$s | constante | shortint | 25
+@aux1 | auxiliar | shortint | -
+actual:pruebacomptime | variable | shortint | -
+base:pruebacomptime | variable comptime | shortint | 10
+epsilon:pruebacomptime | variable comptime | singlef | -
+limite:pruebacomptime | variable comptime | shortint | 100
+pi:pruebacomptime | variable comptime | singlef | -
+pruebacomptime | nombre de programa | - | -
+res:pruebacomptime | variable | shortint | -
+Total de simbolos: 12

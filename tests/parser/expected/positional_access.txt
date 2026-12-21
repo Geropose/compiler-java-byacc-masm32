@@ -1,0 +1,96 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL pruebaaccesoposicional
+0   ( := , idx:pruebaaccesoposicional , 1$s )
+1   ( [] , r1:pruebaaccesoposicional , 0$s )
+2   ( := , [1] , 10$s )
+3   ( [] , r1:pruebaaccesoposicional , 1$s )
+4   ( := , [3] , 20$s )
+5   ( [] , r2:pruebaaccesoposicional , 0$s )
+6   ( := , [5] , 30$s )
+7   ( [] , r1:pruebaaccesoposicional , idx:pruebaaccesoposicional )
+8   ( [] , r2:pruebaaccesoposicional , 0$s )
+9   ( + , [8] , 5$s )
+10  ( := , [7] , [9] )
+11  ( [] , r1:pruebaaccesoposicional , 0$s )
+12  ( [] , r1:pruebaaccesoposicional , 1$s )
+13  ( + , [11] , [12] )
+14  ( [] , r2:pruebaaccesoposicional , 0$s )
+15  ( + , [13] , [14] )
+16  ( := , total:pruebaaccesoposicional , [15] )
+17  ( [] , r1:pruebaaccesoposicional , 0$s )
+18  ( [] , r2:pruebaaccesoposicional , 0$s )
+19  ( < , [17] , [18] )
+20  ( BF , [19] , [22] )
+21  ( POUT , "atributo r1 menor" , - )
+22  ( POUT , total:pruebaaccesoposicional , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL pruebaaccesoposicional
+0   ( := , idx:pruebaaccesoposicional , 1$s )
+1   ( [] , r1:pruebaaccesoposicional , 0$s )
+2   ( := , [1] , 10$s )
+3   ( [] , r1:pruebaaccesoposicional , 1$s )
+4   ( := , [3] , 20$s )
+5   ( [] , r2:pruebaaccesoposicional , 0$s )
+6   ( := , [5] , 30$s )
+7   ( [] , r1:pruebaaccesoposicional , idx:pruebaaccesoposicional )
+8   ( [] , r2:pruebaaccesoposicional , 0$s )
+9   ( + , [8] , 5$s )
+10  ( := , [7] , [9] )
+11  ( [] , r1:pruebaaccesoposicional , 0$s )
+12  ( [] , r1:pruebaaccesoposicional , 1$s )
+13  ( + , [11] , [12] )
+14  ( [] , r2:pruebaaccesoposicional , 0$s )
+15  ( + , [13] , [14] )
+16  ( := , total:pruebaaccesoposicional , [15] )
+17  ( [] , r1:pruebaaccesoposicional , 0$s )
+18  ( [] , r2:pruebaaccesoposicional , 0$s )
+19  ( < , [17] , [18] )
+20  ( BF , [19] , [22] )
+21  ( POUT , "atributo r1 menor" , - )
+22  ( POUT , total:pruebaaccesoposicional , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/parser/positional_access.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"atributo r1 menor" | cadena | cadena | -
+0$s | constante | shortint | 0
+1$s | constante | shortint | 1
+10$s | constante | shortint | 10
+20$s | constante | shortint | 20
+30$s | constante | shortint | 30
+5$s | constante | shortint | 5
+@aux1 | auxiliar | shortint | -
+@aux10 | auxiliar | shortint | -
+@aux11 | auxiliar | shortint | -
+@aux12 | auxiliar | shortint | -
+@aux13 | auxiliar | shortint | -
+@aux2 | auxiliar | shortint | -
+@aux3 | auxiliar | shortint | -
+@aux4 | auxiliar | shortint | -
+@aux5 | auxiliar | shortint | -
+@aux6 | auxiliar | shortint | -
+@aux7 | auxiliar | shortint | -
+@aux8 | auxiliar | shortint | -
+@aux9 | auxiliar | shortint | -
+dato1:pruebaaccesoposicional:registro | atributo | shortint | -
+dato2:pruebaaccesoposicional:registro | atributo | shortint | -
+dato3:pruebaaccesoposicional:registro | atributo | shortint | -
+idx:pruebaaccesoposicional | variable | shortint | -
+pruebaaccesoposicional | nombre de programa | - | -
+r1:pruebaaccesoposicional | objeto | registro:pruebaaccesoposicional | -
+r2:pruebaaccesoposicional | objeto | registro:pruebaaccesoposicional | -
+registro:pruebaaccesoposicional | clase | - | -
+    codigo: c15
+    atributos: dato1:pruebaaccesoposicional:registro (shortint), dato2:pruebaaccesoposicional:registro (shortint), dato3:pruebaaccesoposicional:registro (shortint)
+total:pruebaaccesoposicional | variable | shortint | -
+Total de simbolos: 29

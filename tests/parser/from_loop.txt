@@ -1,0 +1,16 @@
+//tema 14: sentencia from
+pruebafrom
+shortint i, suma, total;
+begin
+    suma := 0$s;
+    total := 0$s;
+    from i := 1$s to 10$s by 1$s repeat
+        suma := suma + i;
+    from i := -5$s to 5$s by 2$s repeat
+    begin
+        total := total + i;
+        pout(i);
+    end;
+    pout("fin de bucles from");
+    pout(suma + total);
+end

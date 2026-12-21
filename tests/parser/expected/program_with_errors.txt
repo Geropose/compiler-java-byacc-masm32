@@ -1,0 +1,76 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL programa_errores
+0   ( := , b:programa_errores , 20$s )
+1   ( POUT , "error" , - )
+2   ( == , b:programa_errores , 20$s )
+3   ( BF , [2] , [5] )
+4   ( := , c:programa_errores , 30$s )
+5   ( := , b:programa_errores , 5$s )
+6   ( := , a:programa_errores , b:programa_errores )
+7   ( := , c:programa_errores , 1$s )
+8   ( := , b:programa_errores , c:programa_errores )
+9   ( := , a:programa_errores , b:programa_errores )
+10  ( + , a:programa_errores , 1$s )
+11  ( := , a:programa_errores , [10] )
+12  ( POUT , "recupero" , - )
+13  ( RET , 0$s , - )
+
+FUNCION AUTO f:programa_errores
+0   ( POUT , p:programa_errores:f , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL programa_errores
+0   ( := , b:programa_errores , 20$s )
+1   ( POUT , "error" , - )
+2   ( == , b:programa_errores , 20$s )
+3   ( BF , [2] , [5] )
+4   ( := , c:programa_errores , 30$s )
+5   ( := , b:programa_errores , 5$s )
+6   ( := , a:programa_errores , b:programa_errores )
+7   ( := , c:programa_errores , 1$s )
+8   ( := , b:programa_errores , c:programa_errores )
+9   ( := , a:programa_errores , b:programa_errores )
+10  ( + , a:programa_errores , 1$s )
+11  ( := , a:programa_errores , [10] )
+12  ( POUT , "recupero" , - )
+13  ( RET , 0$s , - )
+
+FUNCION AUTO f:programa_errores
+0   ( POUT , p:programa_errores:f , - )
+
+ERRORES
+Linea 5: ERROR SINTACTICO - falta ';' al final de la declaracion de variables.
+Linea 7: ERROR SINTACTICO - la funcion auto no tiene ninguna sentencia ret.
+Linea 13: ERROR SINTACTICO - falta ';' al final de la asignacion.
+Linea 17: ERROR SINTACTICO - falta el ')' que cierra la condicion del if.
+Linea 23: ERROR SINTACTICO - falta end_if.
+Linea 23: ERROR SINTACTICO - en una asignacion dentro de una expresion va '=', no ':='.
+Linea 25: ERROR SINTACTICO - no se permite anidamiento de asignaciones en expresiones.
+Linea 27: ERROR SINTACTICO - falta algun elemento en el encabezado del from (id, ':=', to, by o constantes).
+
+WARNINGS
+(ninguno)
+
+No se genera codigo Assembler por errores de compilacion.
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"error" | cadena | cadena | -
+"recupero" | cadena | cadena | -
+0$s | constante | shortint | 0
+1$s | constante | shortint | 1
+10$s | constante | shortint | 10
+20$s | constante | shortint | 20
+30$s | constante | shortint | 30
+5$s | constante | shortint | 5
+a:programa_errores | variable | shortint | -
+b:programa_errores | variable | shortint | -
+c:programa_errores | variable | shortint | -
+f:programa_errores | funcion auto | - | -
+    parametros: p:programa_errores:f (shortint)
+p:programa_errores:f | parametro | shortint | -
+programa_errores | nombre de programa | - | -
+x:programa_errores | variable | shortint | -
+Total de simbolos: 15

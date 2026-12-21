@@ -1,0 +1,90 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL pruebatosf
+0   ( := , entero1:pruebatosf , 10$s )
+1   ( := , entero2:pruebatosf , 3$s )
+2   ( TOSF , entero1:pruebatosf , - )
+3   ( := , real1:pruebatosf , [2] )
+4   ( * , entero2:pruebatosf , 2$s )
+5   ( + , entero1:pruebatosf , [4] )
+6   ( TOSF , [5] , - )
+7   ( / , [6] , 2.5 )
+8   ( := , real2:pruebatosf , [7] )
+9   ( TOSF , entero2:pruebatosf , - )
+10  ( := , val:pruebatosf:procesar , [9] )
+11  ( CALL , procesar:pruebatosf , - )
+12  ( := , real1:pruebatosf , [11] )
+13  ( TOSF , entero1:pruebatosf , - )
+14  ( > , [13] , 5.0 )
+15  ( BF , [14] , [17] )
+16  ( POUT , "conversion correcta" , - )
+17  ( POUT , real2:pruebatosf , - )
+
+FUNCION procesar:pruebatosf
+0   ( * , val:pruebatosf:procesar , 2.0 )
+1   ( RET , [0] , - )
+2   ( RET , 0.0 , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL pruebatosf
+0   ( := , entero1:pruebatosf , 10$s )
+1   ( := , entero2:pruebatosf , 3$s )
+2   ( TOSF , entero1:pruebatosf , - )
+3   ( := , real1:pruebatosf , [2] )
+4   ( * , entero2:pruebatosf , 2$s )
+5   ( + , entero1:pruebatosf , [4] )
+6   ( TOSF , [5] , - )
+7   ( / , [6] , 2.5 )
+8   ( := , real2:pruebatosf , [7] )
+9   ( TOSF , entero2:pruebatosf , - )
+10  ( := , val:pruebatosf:procesar , [9] )
+11  ( CALL , procesar:pruebatosf , - )
+12  ( := , real1:pruebatosf , [11] )
+13  ( TOSF , entero1:pruebatosf , - )
+14  ( > , [13] , 5.0 )
+15  ( BF , [14] , [17] )
+16  ( POUT , "conversion correcta" , - )
+17  ( POUT , real2:pruebatosf , - )
+
+FUNCION procesar:pruebatosf
+0   ( * , val:pruebatosf:procesar , 2.0 )
+1   ( RET , [0] , - )
+2   ( RET , 0.0 , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/parser/tosf.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"conversion correcta" | cadena | cadena | -
+0.0 | constante | singlef | 0.0
+10$s | constante | shortint | 10
+2$s | constante | shortint | 2
+2.0 | constante | singlef | 2.0
+2.5 | constante | singlef | 2.5
+3$s | constante | shortint | 3
+5.0 | constante | singlef | 5.0
+@aux1 | auxiliar | singlef | -
+@aux2 | auxiliar | shortint | -
+@aux3 | auxiliar | shortint | -
+@aux4 | auxiliar | singlef | -
+@aux5 | auxiliar | singlef | -
+@aux6 | auxiliar | singlef | -
+@aux7 | auxiliar | singlef | -
+@aux8 | auxiliar | singlef | -
+@aux9 | auxiliar | singlef | -
+entero1:pruebatosf | variable | shortint | -
+entero2:pruebatosf | variable | shortint | -
+procesar:pruebatosf | funcion | singlef | -
+    parametros: val:pruebatosf:procesar (singlef)
+pruebatosf | nombre de programa | - | -
+real1:pruebatosf | variable | singlef | -
+real2:pruebatosf | variable | singlef | -
+val:pruebatosf:procesar | parametro | singlef | -
+Total de simbolos: 24

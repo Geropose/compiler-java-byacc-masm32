@@ -1,0 +1,2 @@
+herencia multiple reconocida
+10

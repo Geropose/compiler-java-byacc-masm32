@@ -1,0 +1,68 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL pruebaherenciamultiple
+0   ( [] , comp1:pruebaherenciamultiple , 0$s )
+1   ( := , [0] , 1$s )
+2   ( := , comando:pruebaherenciamultiple:componente:operar , 10$s )
+3   ( CALL , operar:pruebaherenciamultiple:componente , comp1:pruebaherenciamultiple )
+4   ( := , estado:pruebaherenciamultiple , [3] )
+5   ( POUT , "herencia multiple reconocida" , - )
+6   ( POUT , estado:pruebaherenciamultiple , - )
+
+METODO operar:pruebaherenciamultiple:componente
+0   ( := , id:pruebaherenciamultiple:componente , comando:pruebaherenciamultiple:componente:operar )
+1   ( RET , id:pruebaherenciamultiple:componente , - )
+2   ( RET , 0$s , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL pruebaherenciamultiple
+0   ( [] , comp1:pruebaherenciamultiple , 0$s )
+1   ( := , [0] , 1$s )
+2   ( := , comando:pruebaherenciamultiple:componente:operar , 10$s )
+3   ( CALL , operar:pruebaherenciamultiple:componente , comp1:pruebaherenciamultiple )
+4   ( := , estado:pruebaherenciamultiple , [3] )
+5   ( POUT , "herencia multiple reconocida" , - )
+6   ( POUT , estado:pruebaherenciamultiple , - )
+
+METODO operar:pruebaherenciamultiple:componente
+0   ( := , id:pruebaherenciamultiple:componente , comando:pruebaherenciamultiple:componente:operar )
+1   ( RET , id:pruebaherenciamultiple:componente , - )
+2   ( RET , 0$s , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/parser/multiple_inheritance.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"herencia multiple reconocida" | cadena | cadena | -
+0$s | constante | shortint | 0
+1$s | constante | shortint | 1
+10$s | constante | shortint | 10
+@aux1 | auxiliar | shortint | -
+@aux2 | auxiliar | shortint | -
+comando:pruebaherenciamultiple:componente:operar | parametro | shortint | -
+comp1:pruebaherenciamultiple | objeto | componente:pruebaherenciamultiple | -
+componente:pruebaherenciamultiple | clase | - | -
+    codigo: c03
+    atributos: id:pruebaherenciamultiple:componente (shortint)
+    padres: visualizable:pruebaherenciamultiple, serializable:pruebaherenciamultiple
+estado:pruebaherenciamultiple | variable | shortint | -
+id:pruebaherenciamultiple:componente | atributo | shortint | -
+modo:pruebaherenciamultiple:visualizable | atributo | shortint | -
+operar:pruebaherenciamultiple:componente | metodo | shortint | -
+    parametros: comando:pruebaherenciamultiple:componente:operar (shortint)
+pruebaherenciamultiple | nombre de programa | - | -
+serializable:pruebaherenciamultiple | clase | - | -
+    codigo: c02
+    atributos: version:pruebaherenciamultiple:serializable (shortint)
+version:pruebaherenciamultiple:serializable | atributo | shortint | -
+visualizable:pruebaherenciamultiple | clase | - | -
+    codigo: c01
+    atributos: modo:pruebaherenciamultiple:visualizable (shortint)
+Total de simbolos: 17

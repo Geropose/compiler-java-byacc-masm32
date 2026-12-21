@@ -1,0 +1,79 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL pruebafrom
+0   ( := , suma:pruebafrom , 0$s )
+1   ( := , total:pruebafrom , 0$s )
+2   ( := , i:pruebafrom , 1$s )
+3   ( < , i:pruebafrom , 10$s )
+4   ( BF , [3] , [10] )
+5   ( + , suma:pruebafrom , i:pruebafrom )
+6   ( := , suma:pruebafrom , [5] )
+7   ( + , i:pruebafrom , 1$s )
+8   ( := , i:pruebafrom , [7] )
+9   ( BI , [3] , - )
+10  ( := , i:pruebafrom , -5$s )
+11  ( < , i:pruebafrom , 5$s )
+12  ( BF , [11] , [19] )
+13  ( + , total:pruebafrom , i:pruebafrom )
+14  ( := , total:pruebafrom , [13] )
+15  ( POUT , i:pruebafrom , - )
+16  ( + , i:pruebafrom , 2$s )
+17  ( := , i:pruebafrom , [16] )
+18  ( BI , [11] , - )
+19  ( POUT , "fin de bucles from" , - )
+20  ( + , suma:pruebafrom , total:pruebafrom )
+21  ( POUT , [20] , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL pruebafrom
+0   ( := , suma:pruebafrom , 0$s )
+1   ( := , total:pruebafrom , 0$s )
+2   ( := , i:pruebafrom , 1$s )
+3   ( < , i:pruebafrom , 10$s )
+4   ( BF , [3] , [10] )
+5   ( + , suma:pruebafrom , i:pruebafrom )
+6   ( := , suma:pruebafrom , [5] )
+7   ( + , i:pruebafrom , 1$s )
+8   ( := , i:pruebafrom , [7] )
+9   ( BI , [3] , - )
+10  ( := , i:pruebafrom , -5$s )
+11  ( < , i:pruebafrom , 5$s )
+12  ( BF , [11] , [19] )
+13  ( + , total:pruebafrom , i:pruebafrom )
+14  ( := , total:pruebafrom , [13] )
+15  ( POUT , i:pruebafrom , - )
+16  ( + , i:pruebafrom , 2$s )
+17  ( := , i:pruebafrom , [16] )
+18  ( BI , [11] , - )
+19  ( POUT , "fin de bucles from" , - )
+20  ( + , suma:pruebafrom , total:pruebafrom )
+21  ( POUT , [20] , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/parser/from_loop.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"fin de bucles from" | cadena | cadena | -
+-5$s | constante | shortint | -5
+0$s | constante | shortint | 0
+1$s | constante | shortint | 1
+10$s | constante | shortint | 10
+2$s | constante | shortint | 2
+5$s | constante | shortint | 5
+@aux1 | auxiliar | shortint | -
+@aux2 | auxiliar | shortint | -
+@aux3 | auxiliar | shortint | -
+@aux4 | auxiliar | shortint | -
+@aux5 | auxiliar | shortint | -
+i:pruebafrom | variable | shortint | -
+pruebafrom | nombre de programa | - | -
+suma:pruebafrom | variable | shortint | -
+total:pruebafrom | variable | shortint | -
+Total de simbolos: 16

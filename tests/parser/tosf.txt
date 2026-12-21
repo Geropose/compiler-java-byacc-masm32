@@ -1,0 +1,19 @@
+//tema 33: conversion tosf
+pruebatosf
+shortint entero1, entero2;
+singlef real1, real2;
+singlef function procesar(singlef val)
+begin
+    ret(val * 2.0);
+end
+begin
+    entero1 := 10$s;
+    entero2 := 3$s;
+    real1 := tosf(entero1);
+    real2 := tosf(entero1 + entero2 * 2$s) / 2.5;
+    real1 := procesar(tosf(entero2));
+    if (tosf(entero1) > 5.0)
+        pout("conversion correcta");
+    end_if;
+    pout(real2);
+end
