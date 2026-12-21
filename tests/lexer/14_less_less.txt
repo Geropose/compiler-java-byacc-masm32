@@ -1,0 +1,2 @@
+// Prueba que el autómata lee el primer <, ve que no viene un =, lo entrega como un < solo, y vuelve a arrancar para entregar el segundo <. Ningun error.
+a << b

@@ -1,0 +1,6 @@
+// Escribe comentarios con //. Demuestra que el compilador los saltea sin gastar memoria y que si adentro del comentario se escriben cosas mal (arrobas, comillas sin cerrar o números que no son validos), las ignora por completo y no tira error.
+
+// esta linea tiene simbolos que solos serian error: @ # 300$s "sin cerrar
+a
+//comentario pegado a las barras, sin espacio
+// comentario en la ultima linea del archivo

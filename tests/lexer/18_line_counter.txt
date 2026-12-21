@@ -1,0 +1,15 @@
+//Comprueba el contador de lineas, atravesando comentarios, lineas en blanco y cadenas multilinea
+
+// comentario
+
+a := 1$s;
+
+"cadena que
+cruza
+tres lineas"
+varMal := 2$s;
+
+// otro comentario
+
+
+25

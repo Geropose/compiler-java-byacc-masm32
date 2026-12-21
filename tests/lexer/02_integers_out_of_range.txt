@@ -1,0 +1,4 @@
+//Prueba constantes que superan el límite de 8 bits
+128$s
+200$s
+99999999999999999999$s

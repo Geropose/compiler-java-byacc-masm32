@@ -1,0 +1,11 @@
+TOKENS DETECTADOS
+
+ERRORES LEXICOS
+Linea 2: ERROR LEXICO - constante entera sin el sufijo $s
+
+WARNINGS
+(ninguno)
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+Total de simbolos: 0

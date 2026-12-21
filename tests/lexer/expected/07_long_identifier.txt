@@ -1,0 +1,13 @@
+TOKENS DETECTADOS
+<ID, 257, TS: "identificador_larguisi">
+
+ERRORES LEXICOS
+(ninguno)
+
+WARNINGS
+Linea 2: WARNING - el identificador "identificador_larguisimo_que_se_pasa" supera los 22 caracteres y se trunca a "identificador_larguisi".
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+identificador_larguisi | - | - | -
+Total de simbolos: 1

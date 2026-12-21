@@ -1,0 +1,3 @@
+//Comprueba que -128$s se reconozca correctamente como el token - seguido del //entero 128$s (que es el tope negativo válido).-129$s es rechazado de inmediato por superar el rango permitido.
+-128$s
+-129$s

@@ -1,0 +1,24 @@
+TOKENS DETECTADOS
+<ID, 257, TS: "a">
+<OP_ASIGNACION, 272>
+<CTE_INT, 258, TS: "1$s">
+<;, 59>
+<CTE_STRING, 260, TS: ""cadena quecruzatres lineas"">
+<OP_ASIGNACION, 272>
+<CTE_INT, 258, TS: "2$s">
+<;, 59>
+
+ERRORES LEXICOS
+Linea 10: ERROR LEXICO - el identificador "varMal" tiene mayusculas; los identificadores van solo en minusculas.
+Linea 15: ERROR LEXICO - constante entera sin el sufijo $s
+
+WARNINGS
+(ninguno)
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"cadena quecruzatres lineas" | cadena | cadena | -
+1$s | constante | shortint | 1
+2$s | constante | shortint | 2
+a | - | - | -
+Total de simbolos: 4

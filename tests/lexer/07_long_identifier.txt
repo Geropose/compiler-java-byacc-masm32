@@ -1,0 +1,2 @@
+//Prueba el comportamiento del analizador léxico cuando una variable supera los 22 caracteres. Verifica que se genere un warning, que el identificador se guarde recortado en la Tabla de Símbolos y que el resto de la palabra sea consumido sin afectar la lectura de los tokens siguientes.
+identificador_larguisimo_que_se_pasa

@@ -1,0 +1,5 @@
+//Abre una cadena con " y deja que el archivo se termine sin poner la comilla de cierre. El error marca el número de línea donde abriste la comilla, para encontrar donde fue la equivocacion
+pout
+"esta cadena abre en la linea 5
+y sigue
+y el archivo se termina sin la comilla de cierre

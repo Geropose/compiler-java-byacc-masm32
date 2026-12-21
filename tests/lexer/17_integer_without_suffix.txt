@@ -1,0 +1,2 @@
+//Testea el uso estricto del sufijo $s en constantes enteras, dando error en este caso (intenta ingresar 25 sin sufijo)
+25

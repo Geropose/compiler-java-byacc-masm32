@@ -1,0 +1,26 @@
+TOKENS DETECTADOS
+<CTE_FLOAT, 259, TS: ".6">
+<CTE_FLOAT, 259, TS: "15.2">
+<CTE_FLOAT, 259, TS: "1.2s+10">
+<ID, 257, TS: "b1">
+<., 46>
+<ID, 257, TS: "m">
+<CTE_FLOAT, 259, TS: "1.2">
+<CTE_FLOAT, 259, TS: ".3">
+
+ERRORES LEXICOS
+Linea 5: ERROR LEXICO - la parte decimal es obligatoria despues del punto
+
+WARNINGS
+(ninguno)
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+.3 | constante | singlef | 0.3
+.6 | constante | singlef | 0.6
+1.2 | constante | singlef | 1.2
+1.2s+10 | constante | singlef | 1.2E10
+15.2 | constante | singlef | 15.2
+b1 | - | - | -
+m | - | - | -
+Total de simbolos: 7

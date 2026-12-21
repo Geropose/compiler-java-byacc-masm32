@@ -1,0 +1,4 @@
+//realiza una prueba de caso valido y limite superior para las constantes //enteras cortas de 8 bits
+0$s
+1$s
+127$s

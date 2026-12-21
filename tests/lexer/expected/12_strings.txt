@@ -1,0 +1,17 @@
+TOKENS DETECTADOS
+<CTE_STRING, 260, TS: ""cadena simple"">
+<CTE_STRING, 260, TS: ""cadena quesigue en otra linea"">
+<CTE_STRING, 260, TS: """">
+
+ERRORES LEXICOS
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"" | cadena | cadena | -
+"cadena quesigue en otra linea" | cadena | cadena | -
+"cadena simple" | cadena | cadena | -
+Total de simbolos: 3

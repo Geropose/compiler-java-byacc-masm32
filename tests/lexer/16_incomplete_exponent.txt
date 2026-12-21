@@ -1,0 +1,2 @@
+// Valida el exponente en las constantes de punto flotante (intenta ingresar un 1.2s y por falta de exponente suelta un error lexico)
+1.2s;

@@ -1,0 +1,14 @@
+TOKENS DETECTADOS
+
+ERRORES LEXICOS
+Linea 2: ERROR LEXICO - la constante de punto flotante "3.40282347s+38" esta fuera del rango permitido.
+Linea 3: ERROR LEXICO - la constante de punto flotante "1.17549435s-38" esta fuera del rango permitido.
+Linea 4: ERROR LEXICO - la constante de punto flotante "1.0s40" esta fuera del rango permitido.
+Linea 5: ERROR LEXICO - la constante de punto flotante "1.0s-40" esta fuera del rango permitido.
+
+WARNINGS
+(ninguno)
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+Total de simbolos: 0

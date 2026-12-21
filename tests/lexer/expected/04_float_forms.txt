@@ -1,0 +1,27 @@
+TOKENS DETECTADOS
+<CTE_FLOAT, 259, TS: "15.2">
+<CTE_FLOAT, 259, TS: "1.0">
+<CTE_FLOAT, 259, TS: "0.0">
+<CTE_FLOAT, 259, TS: ".6">
+<CTE_FLOAT, 259, TS: "3.0s-5">
+<CTE_FLOAT, 259, TS: "2.5s-1">
+<CTE_FLOAT, 259, TS: "1.2s+10">
+<CTE_FLOAT, 259, TS: ".2s34">
+
+ERRORES LEXICOS
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+.2s34 | constante | singlef | 2.0E33
+.6 | constante | singlef | 0.6
+0.0 | constante | singlef | 0.0
+1.0 | constante | singlef | 1.0
+1.2s+10 | constante | singlef | 1.2E10
+15.2 | constante | singlef | 15.2
+2.5s-1 | constante | singlef | 0.25
+3.0s-5 | constante | singlef | 3.0E-5
+Total de simbolos: 8

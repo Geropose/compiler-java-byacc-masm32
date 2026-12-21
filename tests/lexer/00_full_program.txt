@@ -1,0 +1,20 @@
+//evalúa en un solo archivo que todas las piezas del analizador léxico funcionen juntas, combinando una primera mitad válida con una segunda mitad cargada de errores intencionales.
+class ejemplo
+BEGIN
+    SHORTINT contador, total;
+    SINGLEF promedio;
+    contador := 10$s;
+    total = contador + 5$s;
+    promedio := 3.5s-2;
+    IF (contador >= 10$s)
+        POUT "hola
+mundo";
+    else
+        POUT "fin";
+    END_if
+    varMal := 1$s;
+    a : b
+    x = 300$s;
+    y = 1.0s40;
+    z = 5 @
+END

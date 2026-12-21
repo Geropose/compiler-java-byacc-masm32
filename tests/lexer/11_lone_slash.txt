@@ -1,0 +1,2 @@
+//Asegura que, cuando el compilador ve una barra sola (/) no se quede esperando otra para hacer un comentario, sino que se dé cuenta de que es una división matemática, retroceda un carácter y entregue el token /
+x / y

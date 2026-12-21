@@ -1,0 +1,7 @@
+// Testea todos los posibles casos que involucren al “.“(punto), dando error en los casos donde corresponde (EJ: 3.) y devolviendo los tokens correspondientes de aquellos lexemas escritos de manera correcta
+.6
+15.2
+1.2s+10
+3.
+b1.m
+1.2.3

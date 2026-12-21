@@ -1,0 +1,3 @@
+//Prueba dos casos de identificadores no válidos. La presencia de un símbolo ajeno al lenguaje (@) demostrando que el analizador emite el error y se recupera leyendo los tokens siguientes. El uso de mayúsculas en identificadores (varX), verificando que se rechace la palabra y no se genere ninguna entrada en la Tabla de Símbolos.
+mi@var
+varX

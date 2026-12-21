@@ -1,0 +1,5 @@
+//Prueba cadenas simples, la cadena vacía y una cadena multilínea que tiene un salto de linea(Tema 10). Verifica que en la Tabla de Símbolos el texto se guarde pegado y prolijo
+"cadena simple"
+"cadena que
+sigue en otra linea"
+""

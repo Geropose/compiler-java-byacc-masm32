@@ -1,0 +1,16 @@
+TOKENS DETECTADOS
+<ID, 257, TS: "x">
+</, 47>
+<ID, 257, TS: "y">
+
+ERRORES LEXICOS
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+x | - | - | -
+y | - | - | -
+Total de simbolos: 2

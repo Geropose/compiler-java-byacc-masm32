@@ -1,0 +1,3 @@
+// Prueba la diferencia entre comparar (==) y asignar (=):
+a == b
+a = b

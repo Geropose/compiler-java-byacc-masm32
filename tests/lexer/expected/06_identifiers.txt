@@ -1,0 +1,21 @@
+TOKENS DETECTADOS
+<ID, 257, TS: "contador">
+<ID, 257, TS: "total_2">
+<ID, 257, TS: "a">
+<ID, 257, TS: "x1_y2_z3">
+<ID, 257, TS: "identificador_de_22_ok">
+
+ERRORES LEXICOS
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+a | - | - | -
+contador | - | - | -
+identificador_de_22_ok | - | - | -
+total_2 | - | - | -
+x1_y2_z3 | - | - | -
+Total de simbolos: 5

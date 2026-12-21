@@ -1,0 +1,19 @@
+TOKENS DETECTADOS
+<ID, 257, TS: "a">
+<OP_IGUAL, 275>
+<ID, 257, TS: "b">
+<ID, 257, TS: "a">
+<=, 61>
+<ID, 257, TS: "b">
+
+ERRORES LEXICOS
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+a | - | - | -
+b | - | - | -
+Total de simbolos: 2

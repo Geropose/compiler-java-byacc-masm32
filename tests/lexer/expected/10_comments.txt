@@ -1,0 +1,13 @@
+TOKENS DETECTADOS
+<ID, 257, TS: "a">
+
+ERRORES LEXICOS
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+a | - | - | -
+Total de simbolos: 1

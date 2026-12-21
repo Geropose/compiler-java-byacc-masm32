@@ -1,0 +1,12 @@
+TOKENS DETECTADOS
+<POUT, 266>
+
+ERRORES LEXICOS
+Linea 3: ERROR LEXICO - cadena sin cerrar; la cadena empieza aca.
+
+WARNINGS
+(ninguno)
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+Total de simbolos: 0

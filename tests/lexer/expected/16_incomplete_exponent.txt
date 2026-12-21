@@ -1,0 +1,12 @@
+TOKENS DETECTADOS
+<;, 59>
+
+ERRORES LEXICOS
+Linea 2: ERROR LEXICO - falta el exponente despues de la s
+
+WARNINGS
+(ninguno)
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+Total de simbolos: 0

@@ -1,0 +1,12 @@
+// Se escribe begin, if, pout, etc., en minúsculas, en mayúsculas o mezcladas. Comprueba que el compilador las reconoce a todas como palabras reservadas del sistema y confirma que ninguna de ellas se guarde en la Tabla de Símbolos.
+if IF If
+else ELSE
+end_if END_if END_IF
+begin BEGIN
+end END
+pout POUT
+ret RET
+class CLASS
+function FUNCTION
+shortint SHORTINT
+singlef SINGLEF

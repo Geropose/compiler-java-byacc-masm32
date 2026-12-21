@@ -1,0 +1,10 @@
+//Verifica que el autómata entienda cualquier combinación válida de números con coma: con parte entera y decimal, empezando directo con punto, el 0.0 y con exponente positivo o negativo usando la letra s
+
+15.2
+1.0
+0.0
+.6
+3.0s-5
+2.5s-1
+1.2s+10
+.2s34

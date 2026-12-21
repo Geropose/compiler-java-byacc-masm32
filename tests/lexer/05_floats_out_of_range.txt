@@ -1,0 +1,5 @@
+//Prueba los límites de 32 bits. Los números con exponentes fuera del rango dan error. El rango es con desigualdad estricta, los números que tocan justo los bordes exactos también se rechazan.
+3.40282347s+38
+1.17549435s-38
+1.0s40
+1.0s-40

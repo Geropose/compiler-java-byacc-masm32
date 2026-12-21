@@ -1,0 +1,84 @@
+TOKENS DETECTADOS
+<CLASS, 268>
+<ID, 257, TS: "ejemplo">
+<BEGIN, 264>
+<SHORTINT, 270>
+<ID, 257, TS: "contador">
+<,, 44>
+<ID, 257, TS: "total">
+<;, 59>
+<SINGLEF, 271>
+<ID, 257, TS: "promedio">
+<;, 59>
+<ID, 257, TS: "contador">
+<OP_ASIGNACION, 272>
+<CTE_INT, 258, TS: "10$s">
+<;, 59>
+<ID, 257, TS: "total">
+<=, 61>
+<ID, 257, TS: "contador">
+<+, 43>
+<CTE_INT, 258, TS: "5$s">
+<;, 59>
+<ID, 257, TS: "promedio">
+<OP_ASIGNACION, 272>
+<CTE_FLOAT, 259, TS: "3.5s-2">
+<;, 59>
+<IF, 261>
+<(, 40>
+<ID, 257, TS: "contador">
+<OP_MAYOR_IGUAL, 273>
+<CTE_INT, 258, TS: "10$s">
+<), 41>
+<POUT, 266>
+<CTE_STRING, 260, TS: ""holamundo"">
+<;, 59>
+<ELSE, 262>
+<POUT, 266>
+<CTE_STRING, 260, TS: ""fin"">
+<;, 59>
+<END_IF, 263>
+<OP_ASIGNACION, 272>
+<CTE_INT, 258, TS: "1$s">
+<;, 59>
+<ID, 257, TS: "a">
+<ID, 257, TS: "b">
+<ID, 257, TS: "x">
+<=, 61>
+<;, 59>
+<ID, 257, TS: "y">
+<=, 61>
+<;, 59>
+<ID, 257, TS: "z">
+<=, 61>
+<END, 265>
+
+ERRORES LEXICOS
+Linea 15: ERROR LEXICO - el identificador "varMal" tiene mayusculas; los identificadores van solo en minusculas.
+Linea 16: ERROR LEXICO - se esperaba = despues de : o de !
+Linea 17: ERROR LEXICO - la constante entera "300$s" esta fuera del rango -128 a 127.
+Linea 18: ERROR LEXICO - la constante de punto flotante "1.0s40" esta fuera del rango permitido.
+Linea 19: ERROR LEXICO - constante entera sin el sufijo $s
+Linea 19: ERROR LEXICO - caracter no perteneciente al alfabeto del lenguaje ('@')
+
+WARNINGS
+(ninguno)
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"fin" | cadena | cadena | -
+"holamundo" | cadena | cadena | -
+1$s | constante | shortint | 1
+10$s | constante | shortint | 10
+3.5s-2 | constante | singlef | 0.035
+5$s | constante | shortint | 5
+a | - | - | -
+b | - | - | -
+contador | - | - | -
+ejemplo | - | - | -
+promedio | - | - | -
+total | - | - | -
+x | - | - | -
+y | - | - | -
+z | - | - | -
+Total de simbolos: 15

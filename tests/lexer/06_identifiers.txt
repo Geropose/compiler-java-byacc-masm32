@@ -1,0 +1,7 @@
+//Prueba que se puedan crear variables con letras, números y guión bajo. Incluye una variable que tiene exactamente 22 caracteres para confirmar que entra justo en el límite máximo.
+
+contador
+total_2
+a
+x1_y2_z3
+identificador_de_22_ok

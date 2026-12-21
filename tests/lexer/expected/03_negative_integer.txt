@@ -1,0 +1,15 @@
+TOKENS DETECTADOS
+<-, 45>
+<CTE_INT, 258, TS: "128$s">
+<-, 45>
+
+ERRORES LEXICOS
+Linea 3: ERROR LEXICO - la constante entera "129$s" esta fuera del rango -128 a 127.
+
+WARNINGS
+(ninguno)
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+128$s | constante | shortint | 128
+Total de simbolos: 1

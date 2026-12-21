@@ -1,0 +1,17 @@
+TOKENS DETECTADOS
+<CTE_INT, 258, TS: "0$s">
+<CTE_INT, 258, TS: "1$s">
+<CTE_INT, 258, TS: "127$s">
+
+ERRORES LEXICOS
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+0$s | constante | shortint | 0
+1$s | constante | shortint | 1
+127$s | constante | shortint | 127
+Total de simbolos: 3

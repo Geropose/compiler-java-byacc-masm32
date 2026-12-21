@@ -1,0 +1,16 @@
+TOKENS DETECTADOS
+<ID, 257, TS: "mi">
+<ID, 257, TS: "var">
+
+ERRORES LEXICOS
+Linea 2: ERROR LEXICO - caracter no perteneciente al alfabeto del lenguaje ('@')
+Linea 3: ERROR LEXICO - el identificador "varX" tiene mayusculas; los identificadores van solo en minusculas.
+
+WARNINGS
+(ninguno)
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+mi | - | - | -
+var | - | - | -
+Total de simbolos: 2
