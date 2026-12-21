@@ -1,0 +1,110 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL classes
+0   ( [] , a:classes , 0$s )
+1   ( := , [0] , 10$s )
+2   ( [] , a:classes , 1$s )
+3   ( := , [2] , 100$s )
+4   ( := , amount:classes:counter:add , 5$s )
+5   ( CALL , add:classes:counter , a:classes )
+6   ( := , n:classes , [5] )
+7   ( POUT , n:classes , - )
+8   ( := , b:classes , a:classes )
+9   ( [] , b:classes , 0$s )
+10  ( POUT , [9] , - )
+11  ( [] , t:classes , 0$s )
+12  ( := , [11] , 7$s )
+13  ( [] , t:classes , 1$s )
+14  ( := , [13] , 1$s )
+15  ( := , amount:classes:counter:add , 2$s )
+16  ( CALL , add:classes:counter , t:classes )
+17  ( := , n:classes , [16] )
+18  ( [] , t:classes , 0$s )
+19  ( POUT , [18] , - )
+20  ( [] , t:classes , 1$s )
+21  ( POUT , [20] , - )
+
+METODO add:classes:counter
+0   ( + , value:classes:counter , amount:classes:counter:add )
+1   ( := , value:classes:counter , [0] )
+2   ( RET , value:classes:counter , - )
+3   ( RET , 0$s , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL classes
+0   ( [] , a:classes , 0$s )
+1   ( := , [0] , 10$s )
+2   ( [] , a:classes , 1$s )
+3   ( := , [2] , 100$s )
+4   ( := , amount:classes:counter:add , 5$s )
+5   ( CALL , add:classes:counter , a:classes )
+6   ( := , n:classes , [5] )
+7   ( POUT , n:classes , - )
+8   ( := , b:classes , a:classes )
+9   ( [] , b:classes , 0$s )
+10  ( POUT , [9] , - )
+11  ( [] , t:classes , 0$s )
+12  ( := , [11] , 7$s )
+13  ( [] , t:classes , 1$s )
+14  ( := , [13] , 1$s )
+15  ( := , amount:classes:counter:add , 2$s )
+16  ( CALL , add:classes:counter , t:classes )
+17  ( := , n:classes , [16] )
+18  ( [] , t:classes , 0$s )
+19  ( POUT , [18] , - )
+20  ( [] , t:classes , 1$s )
+21  ( POUT , [20] , - )
+
+METODO add:classes:counter
+0   ( + , value:classes:counter , amount:classes:counter:add )
+1   ( := , value:classes:counter , [0] )
+2   ( RET , value:classes:counter , - )
+3   ( RET , 0$s , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/examples/classes.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+0$s | constante | shortint | 0
+1$s | constante | shortint | 1
+10$s | constante | shortint | 10
+100$s | constante | shortint | 100
+2$s | constante | shortint | 2
+5$s | constante | shortint | 5
+7$s | constante | shortint | 7
+@aux1 | auxiliar | shortint | -
+@aux10 | auxiliar | shortint | -
+@aux2 | auxiliar | shortint | -
+@aux3 | auxiliar | shortint | -
+@aux4 | auxiliar | shortint | -
+@aux5 | auxiliar | shortint | -
+@aux6 | auxiliar | shortint | -
+@aux7 | auxiliar | shortint | -
+@aux8 | auxiliar | shortint | -
+@aux9 | auxiliar | shortint | -
+a:classes | objeto | counter:classes | -
+add:classes:counter | metodo | shortint | -
+    parametros: amount:classes:counter:add (shortint)
+amount:classes:counter:add | parametro | shortint | -
+b:classes | objeto | counter:classes | -
+classes | nombre de programa | - | -
+counter:classes | clase | - | -
+    codigo: c1
+    atributos: value:classes:counter (shortint), limit:classes:counter (shortint)
+limit:classes:counter | atributo | shortint | -
+n:classes | variable | shortint | -
+t:classes | objeto | tagged:classes | -
+tag:classes:tagged | atributo | shortint | -
+tagged:classes | clase | - | -
+    codigo: c2
+    atributos: tag:classes:tagged (shortint)
+    padres: counter:classes
+value:classes:counter | atributo | shortint | -
+Total de simbolos: 29

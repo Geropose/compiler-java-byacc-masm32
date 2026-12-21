@@ -1,0 +1,9 @@
+// Smallest useful program: prints a text and the result of an expression.
+hello
+shortint a, b;
+begin
+    a := 6$s;
+    b := 7$s;
+    pout("six times seven is");
+    pout(a * b);
+end

@@ -1,0 +1,76 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL loops
+0   ( := , total:loops , 0$s )
+1   ( := , i:loops , 1$s )
+2   ( < , i:loops , 6$s )
+3   ( BF , [2] , [9] )
+4   ( + , total:loops , i:loops )
+5   ( := , total:loops , [4] )
+6   ( + , i:loops , 1$s )
+7   ( := , i:loops , [6] )
+8   ( BI , [2] , - )
+9   ( POUT , total:loops , - )
+10  ( := , i:loops , 10$s )
+11  ( > , i:loops , 0$s )
+12  ( BF , [11] , [22] )
+13  ( > , i:loops , 5$s )
+14  ( BF , [13] , [17] )
+15  ( POUT , "high" , - )
+16  ( BI , [18] , - )
+17  ( POUT , "low" , - )
+18  ( POUT , i:loops , - )
+19  ( - , i:loops , 5$s )
+20  ( := , i:loops , [19] )
+21  ( BI , [11] , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL loops
+0   ( := , total:loops , 0$s )
+1   ( := , i:loops , 1$s )
+2   ( < , i:loops , 6$s )
+3   ( BF , [2] , [9] )
+4   ( + , total:loops , i:loops )
+5   ( := , total:loops , [4] )
+6   ( + , i:loops , 1$s )
+7   ( := , i:loops , [6] )
+8   ( BI , [2] , - )
+9   ( POUT , total:loops , - )
+10  ( := , i:loops , 10$s )
+11  ( > , i:loops , 0$s )
+12  ( BF , [11] , [22] )
+13  ( > , i:loops , 5$s )
+14  ( BF , [13] , [17] )
+15  ( POUT , "high" , - )
+16  ( BI , [18] , - )
+17  ( POUT , "low" , - )
+18  ( POUT , i:loops , - )
+19  ( - , i:loops , 5$s )
+20  ( := , i:loops , [19] )
+21  ( BI , [11] , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/examples/loops.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"high" | cadena | cadena | -
+"low" | cadena | cadena | -
+0$s | constante | shortint | 0
+1$s | constante | shortint | 1
+10$s | constante | shortint | 10
+5$s | constante | shortint | 5
+6$s | constante | shortint | 6
+@aux1 | auxiliar | shortint | -
+@aux2 | auxiliar | shortint | -
+@aux3 | auxiliar | shortint | -
+i:loops | variable | shortint | -
+loops | nombre de programa | - | -
+total:loops | variable | shortint | -
+Total de simbolos: 13

@@ -1,0 +1,17 @@
+// A comptime variable only exists while compiling: each use is replaced by
+// the value it has at that point, and operations between constants are done
+// by the compiler. The last part shows an assignment inside an expression:
+// x = (3$s) stores 3 in x and its value takes part in the sum.
+folding
+comptime shortint size;
+shortint area, x;
+begin
+    size := 4$s;
+    area := size * size + 2$s;
+    pout(area);
+    size := size + 1$s;
+    pout(size);
+    area := x = (3$s) + size;
+    pout(x);
+    pout(area);
+end

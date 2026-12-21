@@ -1,0 +1,36 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL hello
+0   ( := , a:hello , 6$s )
+1   ( := , b:hello , 7$s )
+2   ( POUT , "six times seven is" , - )
+3   ( * , a:hello , b:hello )
+4   ( POUT , [3] , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL hello
+0   ( := , a:hello , 6$s )
+1   ( := , b:hello , 7$s )
+2   ( POUT , "six times seven is" , - )
+3   ( * , a:hello , b:hello )
+4   ( POUT , [3] , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/examples/hello.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"six times seven is" | cadena | cadena | -
+6$s | constante | shortint | 6
+7$s | constante | shortint | 7
+@aux1 | auxiliar | shortint | -
+a:hello | variable | shortint | -
+b:hello | variable | shortint | -
+hello | nombre de programa | - | -
+Total de simbolos: 7

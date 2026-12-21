@@ -1,0 +1,11 @@
+// The generated program checks some operations while it runs. Here the sum
+// goes past 127, the largest shortint, so the program stops with a message.
+overflow
+shortint a, b;
+begin
+    a := 100$s;
+    b := 100$s;
+    pout("adding 100 and 100");
+    pout(a + b);
+    pout("this line is never printed");
+end

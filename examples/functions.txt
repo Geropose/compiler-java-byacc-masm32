@@ -1,0 +1,25 @@
+// Functions receive their parameters by copy and give a value back with ret.
+// An "auto function" has no declared type: the compiler takes it from its
+// ret statements. tosf turns a shortint into a singlef.
+functions
+shortint n;
+singlef average;
+shortint function square(shortint x)
+begin
+    ret(x * x);
+end;
+singlef function mean(singlef a, singlef b)
+begin
+    ret(a / 2.0 + b / 2.0);
+end;
+auto function half(shortint v)
+begin
+    ret(tosf(v) / 2.0);
+end;
+begin
+    n := square(9$s);
+    pout(n);
+    average := mean(1.5, 4.0);
+    pout(average);
+    pout(half(5$s));
+end

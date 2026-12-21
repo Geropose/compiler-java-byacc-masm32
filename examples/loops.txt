@@ -1,0 +1,20 @@
+// A from loop goes from the first constant towards the second one, which is
+// left out. The step is a positive constant: the compiler counts up or down
+// depending on which of the two limits is larger.
+loops
+shortint i, total;
+begin
+    total := 0$s;
+    from i := 1$s to 6$s by 1$s repeat
+        total := total + i;
+    pout(total);
+    from i := 10$s to 0$s by 5$s repeat
+    begin
+        if (i > 5$s)
+            pout("high");
+        else
+            pout("low");
+        end_if;
+        pout(i);
+    end;
+end

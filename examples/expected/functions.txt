@@ -1,0 +1,108 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL functions
+0   ( := , x:functions:square , 9$s )
+1   ( CALL , square:functions , - )
+2   ( := , n:functions , [1] )
+3   ( POUT , n:functions , - )
+4   ( := , a:functions:mean , 1.5 )
+5   ( := , b:functions:mean , 4.0 )
+6   ( CALL , mean:functions , - )
+7   ( := , average:functions , [6] )
+8   ( POUT , average:functions , - )
+9   ( := , v:functions:half , 5$s )
+10  ( CALL , half:functions , - )
+11  ( POUT , [10] , - )
+
+FUNCION square:functions
+0   ( * , x:functions:square , x:functions:square )
+1   ( RET , [0] , - )
+2   ( RET , 0$s , - )
+
+FUNCION mean:functions
+0   ( / , a:functions:mean , 2.0 )
+1   ( / , b:functions:mean , 2.0 )
+2   ( + , [0] , [1] )
+3   ( RET , [2] , - )
+4   ( RET , 0.0 , - )
+
+FUNCION AUTO half:functions
+0   ( TOSF , v:functions:half , - )
+1   ( / , [0] , 2.0 )
+2   ( RET , [1] , - )
+3   ( RET , 0.0 , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL functions
+0   ( := , x:functions:square , 9$s )
+1   ( CALL , square:functions , - )
+2   ( := , n:functions , [1] )
+3   ( POUT , n:functions , - )
+4   ( := , a:functions:mean , 1.5 )
+5   ( := , b:functions:mean , 4.0 )
+6   ( CALL , mean:functions , - )
+7   ( := , average:functions , [6] )
+8   ( POUT , average:functions , - )
+9   ( := , v:functions:half , 5$s )
+10  ( CALL , half:functions , - )
+11  ( POUT , [10] , - )
+
+FUNCION square:functions
+0   ( * , x:functions:square , x:functions:square )
+1   ( RET , [0] , - )
+2   ( RET , 0$s , - )
+
+FUNCION mean:functions
+0   ( / , a:functions:mean , 2.0 )
+1   ( / , b:functions:mean , 2.0 )
+2   ( + , [0] , [1] )
+3   ( RET , [2] , - )
+4   ( RET , 0.0 , - )
+
+FUNCION AUTO half:functions
+0   ( TOSF , v:functions:half , - )
+1   ( / , [0] , 2.0 )
+2   ( RET , [1] , - )
+3   ( RET , 0.0 , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/examples/functions.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+0$s | constante | shortint | 0
+0.0 | constante | singlef | 0.0
+1.5 | constante | singlef | 1.5
+2.0 | constante | singlef | 2.0
+4.0 | constante | singlef | 4.0
+5$s | constante | shortint | 5
+9$s | constante | shortint | 9
+@aux1 | auxiliar | shortint | -
+@aux2 | auxiliar | singlef | -
+@aux3 | auxiliar | singlef | -
+@aux4 | auxiliar | shortint | -
+@aux5 | auxiliar | singlef | -
+@aux6 | auxiliar | singlef | -
+@aux7 | auxiliar | singlef | -
+@aux8 | auxiliar | singlef | -
+@aux9 | auxiliar | singlef | -
+a:functions:mean | parametro | singlef | -
+average:functions | variable | singlef | -
+b:functions:mean | parametro | singlef | -
+functions | nombre de programa | - | -
+half:functions | funcion auto | singlef | -
+    parametros: v:functions:half (shortint)
+mean:functions | funcion | singlef | -
+    parametros: a:functions:mean (singlef), b:functions:mean (singlef)
+n:functions | variable | shortint | -
+square:functions | funcion | shortint | -
+    parametros: x:functions:square (shortint)
+v:functions:half | parametro | shortint | -
+x:functions:square | parametro | shortint | -
+Total de simbolos: 26

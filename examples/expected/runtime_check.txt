@@ -1,0 +1,38 @@
+CODIGO INTERMEDIO
+
+PROGRAMA PRINCIPAL overflow
+0   ( := , a:overflow , 100$s )
+1   ( := , b:overflow , 100$s )
+2   ( POUT , "adding 100 and 100" , - )
+3   ( + , a:overflow , b:overflow )
+4   ( POUT , [3] , - )
+5   ( POUT , "this line is never printed" , - )
+
+CODIGO INTERMEDIO CON REDUCCION SIMPLE
+
+PROGRAMA PRINCIPAL overflow
+0   ( := , a:overflow , 100$s )
+1   ( := , b:overflow , 100$s )
+2   ( POUT , "adding 100 and 100" , - )
+3   ( + , a:overflow , b:overflow )
+4   ( POUT , [3] , - )
+5   ( POUT , "this line is never printed" , - )
+
+ERRORES
+(ninguno)
+
+WARNINGS
+(ninguno)
+
+Assembler generado en build/test-output/examples/runtime_check.asm
+
+TABLA DE SIMBOLOS
+Lexema | Uso | Tipo | Valor
+"adding 100 and 100" | cadena | cadena | -
+"this line is never printed" | cadena | cadena | -
+100$s | constante | shortint | 100
+@aux1 | auxiliar | shortint | -
+a:overflow | variable | shortint | -
+b:overflow | variable | shortint | -
+overflow | nombre de programa | - | -
+Total de simbolos: 7

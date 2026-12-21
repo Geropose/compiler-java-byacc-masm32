@@ -1,0 +1,35 @@
+// A class declares attributes and methods, and can inherit from others with
+// extends. Attributes are read and written by position: a[0$s] is the first
+// attribute of the object a. The second name after class is its layout code:
+// objects of classes with the same code can be assigned to each other.
+classes
+shortint n;
+class counter c1
+begin
+    shortint value, limit;
+    shortint add(shortint amount)
+    begin
+        value := value + amount;
+        ret(value);
+    end;
+end;
+class tagged c2
+begin
+    shortint tag;
+    extends counter;
+end;
+counter a, b;
+tagged t;
+begin
+    a[0$s] := 10$s;
+    a[1$s] := 100$s;
+    n := a.add(5$s);
+    pout(n);
+    b := a;
+    pout(b[0$s]);
+    t[0$s] := 7$s;
+    t[1$s] := 1$s;
+    n := t.add(2$s);
+    pout(t[0$s]);
+    pout(t[1$s]);
+end
