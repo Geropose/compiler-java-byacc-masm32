@@ -1,0 +1,17 @@
+* text=auto
+
+# Sources and docs are stored and checked out with LF
+*.java  text eol=lf
+*.y     text eol=lf
+*.md    text eol=lf
+*.yml   text eol=lf
+*.sh    text eol=lf
+matrices/*.txt text eol=lf
+
+# Windows scripts need CRLF
+*.bat   text eol=crlf
+
+# Test programs and expected outputs are compared byte by byte: line numbers
+# in the expected outputs depend on the exact line endings of each source.
+tests/**    -text
+examples/** -text
